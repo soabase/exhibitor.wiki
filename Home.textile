@@ -12,7 +12,12 @@ Exhibitor is a supervisor system for ZooKeeper. It provides a number of features
 
 h1. How do I use Exhibitor?
 
-TBD
+Exhibitor is not a self-contained application. It is meant to be included into an application container of your choice. In addition to the Exhibitor artifacts you need to add:
+* A container such as Tomcat, Jetty, etc.
+* A JAX-RS implementation such as Jersey, RESTEasy, etc.
+* The ZooKeeper server distribution
+
+MORE TBD
 
 h1. Maven / Artifacts
 
