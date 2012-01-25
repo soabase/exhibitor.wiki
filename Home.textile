@@ -16,8 +16,7 @@ Exhibitor is not a self-contained application. It is meant to be included into a
 * A container such as Tomcat, Jetty, etc.
 * A JAX-RS implementation such as Jersey, RESTEasy, etc.
 * The ZooKeeper server distribution
-
-MORE TBD
+* A mechanism to share configuration values between instances
 
 h1. Maven / Artifacts
 
