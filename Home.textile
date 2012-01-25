@@ -18,8 +18,10 @@ h1. Maven / Artifacts
 
 Exhibitor binaries are published to Maven Central:
 
-```java
+```
+<dependency>
 <groupId>com.netflix.exhibitor</groupId>
 <artifactId>exhibitor</artifactId>
 <version>...</version>
+</dependency>
 ```
