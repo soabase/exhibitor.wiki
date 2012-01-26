@@ -21,5 +21,5 @@ You will need to write implementations (or use supplied defaults) for several in
 |BackupSource|FileBasedBackupSource|Used to backup/restore ZooKeeper data|
 |GlobalSharedConfig| FileBasedGlobalSharedConfig
 JDBCBasedGlobalSharedConfig |Stores shared configuration between *all* instances being managed by Exhibitor|
-ProcessOperations|StandardProcessOperations|Methods to start/stop/etc. the local ZooKeeper instance|
+|ProcessOperations|StandardProcessOperations|Methods to start/stop/etc. the local ZooKeeper instance|
 
