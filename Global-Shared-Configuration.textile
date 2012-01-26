@@ -1,0 +1,53 @@
+Exhibitor relies on a few shared configuration values. These values are mutable: i.e. you can use the Exhibitor Gui to change the values and all instances in the ensemble will get the updated values. Possible methods of implementing this are:
+
+* Shared files
+* Database
+* Puppet
+* Chef
+
+Exhibitor comes bundled with a file based and JDBC based implementations. 
+
+h3. GlobalSharedConfig
+
+The GlobalSharedConfig interface is the abstraction Exhibitor uses to get/set the shared configuration values.
+
+```java
+public interface GlobalSharedConfig
+{
+    /**
+     * Return the set of all servers in the ensemble
+     *
+     * @return servers
+     */
+    public Collection<ServerInfo>   getServers();
+
+    /**
+     * Change the set of servers in the ensemble. IMPORTANT: THIS WILL CAUSES INSTANCES TO
+     * RESTART/SHUTDOWN/etc.
+     *
+     * @param newServers new list of servers
+     * @throws Exception errors
+     */
+    public void                     setServers(Collection<ServerInfo> newServers) throws Exception;
+
+    /**
+     * Return the set of all paths being backed-up
+     *
+     * @return list of paths
+     */
+    public Collection<BackupPath>   getBackupPaths();
+
+    /**
+     * Change the set of paths to be backed up
+     *
+     * @param newBackupPaths new paths (can be empty but not null)
+     * @throws Exception errors
+     */
+    public void                     setBackupPaths(Collection<BackupPath> newBackupPaths) throws Exception;
+}
+```
+
+h3. FileBasedGlobalSharedConfig
+FileBasedGlobalSharedConfig is provided you can supply a shared file server. 
+
+TBD
