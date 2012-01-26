@@ -12,3 +12,14 @@ Exhibitor must be part of a Java Web Application Container. Some common containe
 * Tomcat
 * Jetty
 * JBoss
+
+h3. SPI
+
+You will need to write implementations (or use supplied defaults) for several interfaces:
+
+|_.Class|_.Default Implementation(s)|_.Description|
+|BackupSource|FileBasedBackupSource|Used to backup/restore ZooKeeper data|
+|GlobalSharedConfig| FileBasedGlobalSharedConfig
+JDBCBasedGlobalSharedConfig |Stores shared configuration between *all* instances being managed by Exhibitor|
+ProcessOperations|StandardProcessOperations|Methods to start/stop/etc. the local ZooKeeper instance|
+
