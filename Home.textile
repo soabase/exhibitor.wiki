@@ -1,5 +1,7 @@
 h1. What is Exhibitor?
 
+_Use links at right --------->_
+
 According to the "ZooKeeper documentation":http://zookeeper.apache.org/doc/trunk/zookeeperAdmin.html#sc_administering
 
 bq. You will want to have a supervisory process that manages each of your ZooKeeper server processes (JVM).
