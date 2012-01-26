@@ -1,2 +1,3 @@
 * "Top":https://github.com/Netflix/exhibitor/wiki
 * "Buidling/Assembling":https://github.com/Netflix/exhibitor/wiki/Building-Exhibitor
+** "Global Shared Configuration":https://github.com/Netflix/exhibitor/wiki/Global-Shared-Configuration
