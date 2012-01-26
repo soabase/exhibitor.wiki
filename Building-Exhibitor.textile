@@ -24,9 +24,11 @@ JDBCBasedGlobalSharedConfig |Stores shared configuration between *all* instances
 |ProcessOperations|StandardProcessOperations|Methods to start/stop/etc. the local ZooKeeper instance|
 
 h3. Exhibitor
+
 You must inject/allocate a singleton instance of the Exhibitor class and call its start() method. The Exhibitor constructor takes instances of the SPI objects as arguments. It also takes an instance of InstanceConfig which supplies various configuration values needed to run the local Exhibitor instance. Use the InstanceConfigBuilder to set the various values in InstanceConfig. The only required value is the hostname of the local instance.
 
 h3. UIContext and UIResource
+
 The JAX-RS portion of Exhibitor requires that a singleton instance of UIContext be injected. UIContext implements ContextResolver so it should be simple to add to the JAX-RS implementation you are using. Jersey's can be configured to search the CLASSPATH for JAX-RS classes. Otherwise, you can specify them with a Jersey Application object:
 
 ```java
