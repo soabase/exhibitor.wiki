@@ -1,4 +1,4 @@
-h2. Some Assembly Required
+h3. Some Assembly Required
 
 Exhibitor is not a complete application. You can add to it or use it as is. Follow these steps to build a complete Exhibitor based application.
 
