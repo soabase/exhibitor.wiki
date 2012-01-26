@@ -6,7 +6,7 @@ According to the "ZooKeeper documentation":http://zookeeper.apache.org/doc/trunk
 
 bq. You will want to have a supervisory process that manages each of your ZooKeeper server processes (JVM).
 
-Exhibitor is a supervisor system for ZooKeeper. It provides a number of features:
+Exhibitor is a Java supervisor system for ZooKeeper. It provides a number of features:
 * Watches a ZK instance and makes sure it is running
 * Performs periodic backups
 * Perform periodic cleaning of ZK log directory
