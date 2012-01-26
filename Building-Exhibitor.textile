@@ -2,6 +2,10 @@ h3. Some Assembly Required
 
 Exhibitor is not a complete application. You can add to it or use it as is. Follow these steps to build a complete Exhibitor based application.
 
+h3. JAX-RS Implementation
+
+You need to choose a JAX-RS implementation. The industry standard is Jersey. Exhibitor comes bundled with a Jersey binding. See the section on Jersey for Details.
+
 h3. Container
 
 Exhibitor must be part of a Java Web Application Container. Some common containers are:
