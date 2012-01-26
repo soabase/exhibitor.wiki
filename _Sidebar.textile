@@ -1,2 +1,2 @@
 * "Top":https://github.com/Netflix/exhibitor/wiki
-* "Buidling":https://github.com/Netflix/exhibitor/Building-Exhibitor
+* "Buidling":https://github.com/Netflix/exhibitor/wiki/Building-Exhibitor
