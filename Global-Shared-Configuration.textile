@@ -19,7 +19,7 @@ public interface GlobalSharedConfig
      *
      * @return servers
      */
-    public Collection<ServerInfo>   getServers();
+    public Collection<ServerInfo> getServers();
 
     /**
      * Change the set of servers in the ensemble. IMPORTANT: THIS WILL CAUSES INSTANCES TO
@@ -28,14 +28,14 @@ public interface GlobalSharedConfig
      * @param newServers new list of servers
      * @throws Exception errors
      */
-    public void                     setServers(Collection<ServerInfo> newServers) throws Exception;
+    public void setServers(Collection<ServerInfo> newServers) throws Exception;
 
     /**
      * Return the set of all paths being backed-up
      *
      * @return list of paths
      */
-    public Collection<BackupPath>   getBackupPaths();
+    public Collection<BackupPath> getBackupPaths();
 
     /**
      * Change the set of paths to be backed up
@@ -43,11 +43,12 @@ public interface GlobalSharedConfig
      * @param newBackupPaths new paths (can be empty but not null)
      * @throws Exception errors
      */
-    public void                     setBackupPaths(Collection<BackupPath> newBackupPaths) throws Exception;
+    public void setBackupPaths(Collection<BackupPath> newBackupPaths) throws Exception;
 }
 ```
 
 h3. FileBasedGlobalSharedConfig
-FileBasedGlobalSharedConfig is provided you can supply a shared file server. 
+
+FileBasedGlobalSharedConfig is provided as a method to use file server to share config. For a number of reasons (single point of failure, etc.) this is not an ideal solution.  
 
 TBD
