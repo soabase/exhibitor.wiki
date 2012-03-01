@@ -1,2 +1,3 @@
 * "Top":https://github.com/Netflix/exhibitor/wiki
-* "Buidling/Assembling":https://github.com/Netflix/exhibitor/wiki/Building-Exhibitor
+* Standalone Version
+** "Buidling/Assembling":https://github.com/Netflix/exhibitor/wiki/Building-Exhibitor
