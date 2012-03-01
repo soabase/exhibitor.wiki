@@ -22,6 +22,6 @@ _Shared File_
 
 _Amazon S3_
 
-|_.Option|__.Description|
+|_.Option|_.Description|
 |<code>--s3credentials</code>|Path to a properties file containing AWS access credentials. The file must contain two properties: <code>com.netflix.exhibitor.s3.access-key-id</code> and <code>com.netflix.exhibitor.s3.access-secret-key</code>|
 |<code>--s3config</code>|S3 bucket and key in the form <code>[bucket name]:[key]</code>.|
