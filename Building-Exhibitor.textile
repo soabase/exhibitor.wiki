@@ -19,3 +19,7 @@ Maven should create a directory named target and a file named "exhibitor-1.0-jar
 > java -jar target/exhibitor-1.0-jar-with-dependencies.jar --help
 ```
 You should see help for the Exhibitor command line options.
+
+h3. Gradle
+
+TBD
