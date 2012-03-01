@@ -2,6 +2,7 @@ Exhibitor provides these features/functions:
 
 h3. Instance Monitoring
 
+Each Exhibitor instance monitors the ZooKeeper server running on the same server. If ZooKeeper is not running, Exhibitor will write the zoo.cfg file (see Cluster-wide Configuration below) and start it. If ZooKeeper crashes for some reason, Exhibitor will restart it.
 
 h3. Log Cleanup
 h3. Backups
