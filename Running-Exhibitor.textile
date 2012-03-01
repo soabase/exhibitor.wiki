@@ -6,8 +6,17 @@ You can test that it's running correctly by going to this URL in a browser: "htt
 
 The above describes running with the default configuration, however you'll likely need to customize some of the defaults. Exhibitor accepts several command line options (the complete list can is shown when run with <code>--help</code>).
 
-General:
+*General:*
 
 |_.Option|_.Default|_.Description|
 |<code>--port</code>|8080|Port for Exhibitor's HTTP Server|
-|<code>--hostname</code>|(see below)|Hostname of this machine/JVM. This is used when configuring the ZooKeeper ensemble.|
+|<code>--hostname</code>|<code>InetAddress.getLocalHost().getHostName()</code>|Hostname of this machine/JVM. This is used when configuring the ZooKeeper ensemble.|
+
+*Configuration:*
+Exhibitor relies on *shared* configuration (see the separate wiki on [[Shared Configuration]]). The standalone version supports two methods: a shared file or Amazon's S3.
+
+_Shared File_
+
+|_.Option|_.Default|_.Description|
+|<code>--filesystemconfig</code>|n/a|Path to store shared configuration. Exhibitor uses file system locks so you should specify a file on a shared server.|
+
