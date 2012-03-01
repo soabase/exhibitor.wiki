@@ -12,14 +12,6 @@ Exhibitor is a Java supervisor system for ZooKeeper. It provides a number of fea
 * Perform periodic cleaning of ZK log directory
 * A GUI explorer for viewing ZK nodes
 
-h1. How do I use Exhibitor?
-
-Exhibitor is not a self-contained application. It is meant to be included into an application container of your choice. In addition to the Exhibitor artifacts you need to add:
-* A container such as Tomcat, Jetty, etc.
-* A JAX-RS implementation such as Jersey, RESTEasy, etc.
-* The ZooKeeper server distribution
-* A mechanism to share configuration values between instances
-
 h1. Maven / Artifacts
 
 Exhibitor binaries are published to Maven Central.
