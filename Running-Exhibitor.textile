@@ -4,7 +4,7 @@ java -jar <path>/exhibitor-1.0-jar-with-dependencies.jar
 ```
 You can test that it's running correctly by going to this URL in a browser: "http://localhost:8080/exhibitor/v1/ui/index.html":http://localhost:8080/exhibitor/v1/ui/index.html
 
-The above describes running with the default configuration, however you'll likely need to customize some of the defaults. Exhibitor accepts several command line options (the complete list can is shown when run with <code>--help</code>).
+The above describes running with the default configuration, however you'll likely need to customize some of the defaults. Exhibitor accepts several command line options (the complete list is shown when run with <code>--help</code>).
 
 *General:*
 
