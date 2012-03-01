@@ -7,6 +7,7 @@ You can test that it's running correctly by going to this URL in a browser: "htt
 The above describes running with the default configuration, however you'll likely need to customize some of the defaults. Exhibitor accepts several command line options (the complete list can is shown when run with <code>--help</code>).
 
 General:
+
 |_.Option|_.Default|_.Description|
 |<code>--port</code>|8080|Port for Exhibitor's HTTP Server|
 |<code>--hostname</code>|(see below)|Hostname of this machine/JVM. This is used when configuring the ZooKeeper ensemble.|
