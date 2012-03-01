@@ -22,12 +22,9 @@ Exhibitor is not a self-contained application. It is meant to be included into a
 
 h1. Maven / Artifacts
 
-Exhibitor binaries are published to Maven Central:
+Exhibitor binaries are published to Maven Central.
 
-```
-<dependency>
-<groupId>com.netflix.exhibitor</groupId>
-<artifactId>exhibitor</artifactId>
-<version>...</version>
-</dependency>
-```
+|_.GroupID/Org|_.ArtifactID/Name|_.Description|
+|com.netflix.exhibitor|exhibitor-standalone|Self-containing, runnable version of Exhibitor|
+|com.netflix.exhibitor|exhibitor-core|Library version of Exhibitor that can be integrated into your application|
+
