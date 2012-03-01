@@ -1,0 +1,11 @@
+Exhibitor provides these features/functions:
+
+h3. Instance Monitoring
+
+
+h3. Log Cleanup
+h3. Backups
+h3. Selective Restore
+h3. Cluster-wide Configuration
+h3. Visualizer
+
