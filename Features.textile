@@ -28,3 +28,4 @@ Exhibitor attempts to present a single console for your entire ZooKeeper ensembl
 
 h3. Visualizer
 
+Exhibitor provides a graphical tree view of the Zookeeper ZNode hierarchy.
