@@ -6,3 +6,4 @@
 * Core/Library
 ** "Integrating Exhibitor":https://github.com/Netflix/exhibitor/wiki/Integrating-Exhibitor
 * "Features":https://github.com/Netflix/exhibitor/wiki/Features
+* "Using Exhibitor":https://github.com/Netflix/exhibitor/wiki/Using-Exhibitor
