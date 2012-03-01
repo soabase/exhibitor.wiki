@@ -15,5 +15,16 @@ Backups in a ZooKeeper ensemble are more complicated than for a traditional data
 Exhibitor will periodically backup the ZooKeeper transaction files. Once backed up, you can index any of these transaction files. Once indexed, you can search for individual transactions and "replay" them to restore a given ZNode to ZooKeeper.
 
 h3. Cluster-wide Configuration
+
+Exhibitor attempts to present a single console for your entire ZooKeeper ensemble. Configuration changes made in Exhibitor will be applied to the entire ensemble. Here are some of the shared configuration values:
+
+|_.Name|_.Description|
+|ZooKeeper Install Dir|Path to the ZooKeeper server installation|
+|ZooKeeper Data Dir|Path where ZooKeeper should store its data|
+|Log Index Dir|Path where indexed transaction logs should be kept|
+|Servers|List of servers/server-ids in the ensemble|
+|Additional Config|Additional fields/values to store in zoo.cfg|
+
+
 h3. Visualizer
 
