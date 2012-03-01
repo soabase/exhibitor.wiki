@@ -5,3 +5,4 @@
 ** "Running":https://github.com/Netflix/exhibitor/wiki/Running-Exhibitor
 * Core/Library
 ** "Integrating Exhibitor":https://github.com/Netflix/exhibitor/wiki/Integrating-Exhibitor
+* "Features":https://github.com/Netflix/exhibitor/wiki/Features
