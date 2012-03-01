@@ -17,6 +17,11 @@ Exhibitor relies on *shared* configuration (see the separate wiki on [[Shared Co
 
 _Shared File_
 
-|_.Option|_.Default|_.Description|
-|<code>--filesystemconfig</code>|n/a|Path to store shared configuration. Exhibitor uses file system locks so you should specify a file on a shared server.|
+|_.Option|_.Description|
+|<code>--filesystemconfig</code>|Path to store shared configuration. Exhibitor uses file system locks so you should specify a file on a shared server.|
 
+_Amazon S3_
+
+|_.Option|__.Description|
+|<code>--s3credentials</code>|Path to a properties file containing AWS access credentials. The file must contain two properties: <code>com.netflix.exhibitor.s3.access-key-id</code> and <code>com.netflix.exhibitor.s3.access-secret-key</code>|
+|<code>--s3config</code>|S3 bucket and key in the form <code>[bucket name]:[key]</code>.|
