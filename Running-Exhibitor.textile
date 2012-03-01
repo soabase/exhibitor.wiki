@@ -12,6 +12,7 @@ The above describes running with the default configuration, however you'll likel
 |<code>--port</code>|8080|Port for Exhibitor's HTTP Server|
 |<code>--hostname</code>|<code>InetAddress.getLocalHost().getHostName()</code>|Hostname of this machine/JVM. This is used when configuring the ZooKeeper ensemble.|
 
+
 *Configuration:*
 Exhibitor relies on *shared* configuration (see the separate wiki on [[Shared Configuration]]). The standalone version supports two methods: a shared file or Amazon's S3.
 
@@ -25,3 +26,17 @@ _Amazon S3_
 |_.Option|_.Description|
 |<code>--s3credentials</code>|Path to a properties file containing AWS access credentials. The file must contain two properties: <code>com.netflix.exhibitor.s3.access-key-id</code> and <code>com.netflix.exhibitor.s3.access-secret-key</code>|
 |<code>--s3config</code>|S3 bucket and key in the form <code>[bucket name]:[key]</code>.|
+
+*Backups:*
+Exhibitor can periodically backup ZooKeeper's log files. See the separate wiki on [[Backups]] for details. The standalone version supports two types of backups: backups to a file system directory or backups to Amazon's S3.
+
+_Directory_
+
+|_.Option|_.Default|_.Description|
+|<code>--filesystembackup</code>|false|If true, enables log backups to a directory (configured in the Exhibitor web app)|
+
+_Amazon S3_
+
+|_.Option|_.Description|
+|<code>--s3credentials</code>|Path to a properties file containing AWS access credentials. The file must contain two properties: <code>com.netflix.exhibitor.s3.access-key-id</code> and <code>com.netflix.exhibitor.s3.access-secret-key</code>|
+|<code>--s3backup</code>|S3 bucket and key in the form <code>[bucket name]:[key]</code>.|
