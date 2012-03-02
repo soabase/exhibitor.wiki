@@ -1,3 +1,5 @@
+*Contents*
+
 * "Top":https://github.com/Netflix/exhibitor/wiki
 * Standalone Version
 ** "Buidling/Assembling":https://github.com/Netflix/exhibitor/wiki/Building-Exhibitor
@@ -9,4 +11,5 @@
 ** "Backup Provider":https://github.com/Netflix/exhibitor/wiki/Backup-Provider
 * "Features":https://github.com/Netflix/exhibitor/wiki/Features
 * "Shared Configuration":https://github.com/Netflix/exhibitor/wiki/Shared-Configuration
+Using Exhibitor
 * "Using Exhibitor":https://github.com/Netflix/exhibitor/wiki/Using-Exhibitor
