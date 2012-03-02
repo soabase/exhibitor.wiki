@@ -12,7 +12,7 @@
 * "Features":https://github.com/Netflix/exhibitor/wiki/Features
 * "Shared Configuration":https://github.com/Netflix/exhibitor/wiki/Shared-Configuration
 * Using Exhibitor
-* "Configuration":https://github.com/Netflix/exhibitor/wiki/Configuration-UI
-* "Control Panel":https://github.com/Netflix/exhibitor/wiki/Control-Panel-UI
-* "Explorer":https://github.com/Netflix/exhibitor/wiki/Explorer-UI
-* "Backup/Restore":https://github.com/Netflix/exhibitor/wiki/Restore-UI
+** "Configuration":https://github.com/Netflix/exhibitor/wiki/Configuration-UI
+** "Control Panel":https://github.com/Netflix/exhibitor/wiki/Control-Panel-UI
+** "Explorer":https://github.com/Netflix/exhibitor/wiki/Explorer-UI
+** "Backup/Restore":https://github.com/Netflix/exhibitor/wiki/Restore-UI
