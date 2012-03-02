@@ -1,1 +1,3 @@
 TBD
+
+!https://github.com/Netflix/exhibitor/wiki/assets/config.png(Configuration)!
