@@ -2,6 +2,17 @@ The Control Panel shows a section for each instance in the ensemble. Each sectio
 
 !https://github.com/Netflix/exhibitor/wiki/assets/control-panel.png(Control Panel)!
 
+*Status*
+
+|_.Status|_.Description|
+|Server Id|The Server Id set in the Configuration. If this instance is unlisted, the Server Id is -1.|
+|Hostname|This instance's hostname.|
+|Status|* Latent: status isn't known
+* Down: ZooKeeper is not running
+* Not Serving: ZooKeeper is running, but can't communicate with the rest of the ensemble
+* Down Because Unlisted: ZooKeeper is not running, the instance is unlisted and the Restarts When Unlisted switch is off
+* Down Because Restarts Turned Off: ZooKeeper is not running and the Automatic Instance Restarts switch is off|
+
 *Switches*
 
 |_.Switch|_.Description|
@@ -9,4 +20,3 @@ The Control Panel shows a section for each instance in the ensemble. Each sectio
 |Log Cleanup Task|Exhibitor will periodically run the ZooKeeper log cleanup task.|
 |Restarts When Unlisted|"Unlisted" means that the instance is not listed in the Servers list in the current Configuration. This switch controls whether automatic restarts apply when this instance is unlisted.|
 |Backup Logs Task|Exhibitor will periodically backup the ZooKeeper transaction logs.|
-
