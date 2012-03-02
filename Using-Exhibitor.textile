@@ -1,1 +1,3 @@
+NOTE: this wiki assumes you've successfully built and installed Exhibitor
+
 TBD
