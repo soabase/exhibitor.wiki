@@ -1,3 +1,4 @@
 The Explorer connects to the local ZooKeeper instance and displays a hierarchical tree of the ZNodes. You can navigate through the tree and view details for each ZNode. Clicking on a node displays the data and meta-data of the node.
 
 !https://github.com/Netflix/exhibitor/wiki/assets/explorer.png(Explorer)!
+!https://github.com/Netflix/exhibitor/wiki/assets/explorer-bottom.png(Explorer)!
