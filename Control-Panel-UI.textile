@@ -2,7 +2,7 @@ The Control Panel shows a section for each instance in the ensemble. Each sectio
 
 !https://github.com/Netflix/exhibitor/wiki/assets/control-panel.png(Control Panel)!
 
-For each instance in the ensemble, you can set several switches:
+*Switches*
 
 |_.Switch|_.Description|
 |Automatic Instance Restarts|If Exhibitor determines that ZooKeeper is not running, it will try to restart it.|
