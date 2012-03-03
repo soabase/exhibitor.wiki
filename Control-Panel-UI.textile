@@ -25,3 +25,12 @@ The Control Panel shows a section for each instance in the ensemble. Each sectio
 |Log Cleanup Task|Exhibitor will periodically run the ZooKeeper log cleanup task.|
 |Restarts When Unlisted|"Unlisted" means that the instance is not listed in the Servers list in the current Configuration. This switch controls whether automatic restarts apply when this instance is unlisted.|
 |Backup Logs Task|Exhibitor will periodically backup the ZooKeeper transaction logs.|
+
+*Control Buttons*
+
+|_.Button|_.Description|
+|Restart/Stop|Stops the ZooKeeper server if it's running. If Automatic Instance Restarts is on, the ZooKeeper server will also get restarted.|
+|4LTR|Shows a dialog that allows running a ZooKeeper four-letter-word against the server.|
+|Log|Shows the Exhibitor log for the instance.|
+
+
