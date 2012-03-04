@@ -29,7 +29,7 @@ The remaining config depends on what type of Backup you have selected.
 *Amazon S3*
 
 |_.Configuration|_.Description|
-|Throttle|Data throttling. Maximum bytes per millisecond when performing I/O to Amazon"
+|Throttle|Data throttling. Maximum bytes per millisecond when performing I/O to Amazon|
 |S3 Bucket Name|The S3 bucket to use|
 |Max Retries|Maximum retries when uploading/downloading S3 data|
 |Retry Sleep|Sleep time in milliseconds when retrying|
