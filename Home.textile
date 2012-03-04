@@ -1,3 +1,5 @@
+*NOTE: This is beta software*
+
 h1. What is Exhibitor?
 
 _Use links at right --------->_
