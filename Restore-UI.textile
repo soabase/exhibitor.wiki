@@ -6,8 +6,16 @@ To create a new index, click the New Index button.
 
 From this dialog, you can choose to index the current ZooKeeper transaction logs, a specific transaction log somewhere on disk, or a backed-up transaction log.
 
+The main Restore panel shows your current set of indexed logs.
+
 !https://github.com/Netflix/exhibitor/wiki/assets/restore.png(Restore)!
+
+Select one of the logs and click the Open button. From the dialog box that opens, you can see all the transactions from the log. 
 
 !https://github.com/Netflix/exhibitor/wiki/assets/view-index.png(View Index)!
 
+You can also filter the transactions displayed by clicking the Filter button.
+
 !https://github.com/Netflix/exhibitor/wiki/assets/filter-index.png(Filter Index)!
+
+Click on one of the transactions and click the Restore button to "play back" the transaction.
