@@ -16,4 +16,4 @@
 ** "Control Panel":https://github.com/Netflix/exhibitor/wiki/Control-Panel-UI
 ** "Explorer":https://github.com/Netflix/exhibitor/wiki/Explorer-UI
 ** "Backup/Restore":https://github.com/Netflix/exhibitor/wiki/Restore-UI
-* REST
+* "REST":https://github.com/Netflix/exhibitor/wiki/REST
