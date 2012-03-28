@@ -2,7 +2,7 @@ Exhibitor can be integrated into an existing application or you can build an ext
 
 h3. JAX-RS Implementation
 
-You need to choose a JAX-RS implementation. The industry standard is Jersey. TBD
+You need to choose a JAX-RS implementation. The industry standard is Jersey however Exhibitor is compatible with any implementation. 
 
 h3. Container
 
@@ -10,6 +10,3 @@ Exhibitor must be part of a Java Web Application Container. Some common containe
 * Tomcat
 * Jetty
 * JBoss
-
-
-MORE TBD
