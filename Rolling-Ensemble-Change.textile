@@ -1,0 +1,5 @@
+ZooKeeper ensembles are statically configured and difficult to change once running. Exhibitor makes change the servers in the ensemble a lot easier by support Rolling Configuration Changes.
+
+!https://github.com/Netflix/exhibitor/wiki/assets/rolling.png(Rolling Configuration Change)!
+
+More TBD
