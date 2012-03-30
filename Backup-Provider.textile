@@ -1,0 +1,15 @@
+Exhibitor can be configured to do periodic backups of the ZooKeeper transaction logs. These logs can then be indexed to facilitate replaying of specific transactions (see [[Restore UI]] for details).
+
+Backup is implemented via a Backup Provider interface. Exhibitor comes bundled with two with two potential implementations: Filesystem-based and S3-based. You should choose one of these or write your own.
+
+h3. S3
+
+The S3 Backup provider is implemented by <code>S3BackupProvider</code>. You pass an instance of this to the Exhibitor constructor. It takes two arguments:
+* S3ClientFactory - you should use <code>S3ClientFactoryImpl</code> unless you have special needs
+* S3Credential - the AWS access key and id
+
+h3. Filesystem
+
+You can use <code>FileSystemBackupProvider</code> to store backups locally on each instance.
+
+
