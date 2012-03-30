@@ -25,6 +25,9 @@ Exhibitor attempts to present a single console for your entire ZooKeeper ensembl
 |Servers|List of servers/server-ids in the ensemble|
 |Additional Config|Additional fields/values to store in zoo.cfg|
 
+h3. Rolling Ensemble Changes
+
+Exhibitor can update the servers in the ensemble in a rolling fashion so that the ZooKeeper ensemble can stay up and in quorum while the changes are being made.
 
 h3. Visualizer
 
