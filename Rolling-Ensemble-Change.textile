@@ -20,6 +20,6 @@ On the config page remove the instance from the Servers list, commit and select 
 
 _Replace an instance in the ensemble_
 
-This should be done in two steps. Step 1: follow the steps for adding a new instance. Once that completes do Step 2: follow the steps for removing and instance from the ensemble.
+This should be done in two steps. Step 1: follow the steps for adding a new instance. Once that completes do Step 2: follow the steps for removing an instance from the ensemble.
 
 
