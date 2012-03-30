@@ -6,11 +6,20 @@ When you make a change in configuration that requires ZooKeeper instances to be 
 
 !https://github.com/Netflix/exhibitor/wiki/assets/rolling.png(Rolling Configuration Change)!
 
-More TBD
-
 h3. Scenarios
+
+*IMPORTANT:* All ensemble/server list changes should be done *one at a time*. 
 
 _Add a new instance to the ensemble_
 
 On the config page add the new instance to the Servers list, commit and select Rolling Release. When the ensemble is stable, the Rolling Release will complete.
+
+_Remove an instance from the ensemble_
+
+On the config page remove the instance from the Servers list, commit and select Rolling Release. When the ensemble is stable, the Rolling Release will complete. Once the Rolling Release is complete, you can safely shutdown/decommission the old instance.
+
+_Replace an instance in the ensemble_
+
+This should be done in two steps. Step 1: follow the steps for adding a new instance. Once that completes do Step 2: follow the steps for removing and instance from the ensemble.
+
 
