@@ -17,3 +17,4 @@
 ** "Explorer":https://github.com/Netflix/exhibitor/wiki/Explorer-UI
 ** "Backup/Restore":https://github.com/Netflix/exhibitor/wiki/Restore-UI
 ** [[Rolling Ensemble Change]]
+** [[Curator Integration]]
