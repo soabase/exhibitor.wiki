@@ -32,3 +32,7 @@ Exhibitor can update the servers in the ensemble in a rolling fashion so that th
 h3. Visualizer
 
 Exhibitor provides a graphical tree view of the ZooKeeper ZNode hierarchy.
+
+h3. Curator Integration
+
+Exhibitor and Curator (Cur/Ex!) can be configured to work together so that Curator instances are updated for changes in the ensemble. "Click here for details":https://github.com/Netflix/curator/wiki/Exhibitor-Integration.
