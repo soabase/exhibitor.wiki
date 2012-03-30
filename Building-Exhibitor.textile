@@ -14,10 +14,11 @@ To assemble Exhibitor with Maven:
 > mvn assembly:single
 ```
 
-Maven should create a directory named target and a file named "exhibitor-1.0-jar-with-dependencies.jar". To test the JAR, enter:
+Maven should create a directory named "target" and a file named "exhibitor-1.0-jar-with-dependencies.jar". To test the JAR, enter:
 ```
 > java -jar target/exhibitor-1.0-jar-with-dependencies.jar --help
 ```
+
 You should see help for the Exhibitor command line options.
 
 h3. Gradle
@@ -32,8 +33,8 @@ To assemble Exhibitor with Gradle:
 > gradle jar
 ```
 
-Gradle should create a directory named build and a file named "exhibitor-1.0-jar-with-dependencies.jar". To test the JAR, enter:
+Gradle should create a directory named "build/libs" and a file named "exhibitor-1.0.jar". To test the JAR, enter:
 ```
-> java -jar target/exhibitor-1.0-jar-with-dependencies.jar --help
+> java -jar build/libs/exhibitor-1.0.jar --help
 ```
 You should see help for the Exhibitor command line options.
