@@ -1,3 +1,5 @@
+h3. Background
+
 ZooKeeper ensembles are statically configured and difficult to change once running. Exhibitor makes change the servers in the ensemble a lot easier by support Rolling Configuration Changes.
 
 When you make a change in configuration that requires ZooKeeper instances to be restarted, you'll be offered to make the change all at once or as a "Rolling Release". In a rolling release, the config changes are applied to each ZooKeeper instance one at a time. This will keep the ZooKeeper ensemble in quorum and available while the change is made. During the rolling release you'll see this message on the Config tab:
@@ -5,3 +7,10 @@ When you make a change in configuration that requires ZooKeeper instances to be 
 !https://github.com/Netflix/exhibitor/wiki/assets/rolling.png(Rolling Configuration Change)!
 
 More TBD
+
+h3. Scenarios
+
+_Add a new instance to the ensemble_
+
+On the config page add the new instance to the Servers list, commit and select Rolling Release. When the ensemble is stable, the Rolling Release will complete.
+
