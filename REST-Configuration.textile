@@ -1,1 +1,8 @@
-TBD
+APIs concerning the Exhibitor [[Shared Configuration]]. See [[REST Entities]] for descriptions of any arguments/results.
+
+|_. API|_. Arguments|_. Result|_. Description|
+|getSystemState|n/a|State|Returns a complete system state. Can be polled periodically.|
+|setConfig|Config|Result|Change the config. IMPORTANT: this can cause instance restarts.|
+|setConfigRolling|Config|Result|Sets the given config as a rolling config and causes rolling configuration to begin.|
+|forceCommitRolling|n/a|Result|Cancels the rolling config and sets the master config to the rolling config values.|
+|rollbackRolling|n/a|Result|Cancels the rolling config and leaves the master config as is.|
