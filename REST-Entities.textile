@@ -2,6 +2,7 @@ All Exhibitor entities are received/returned as JSON.
 
 h3. Result
 
+Many Exhibitor APIs return a Result to indicate success or failure.
 ```
 {
     "succeeded": boolean,
@@ -9,18 +10,15 @@ h3. Result
 }
 ```
 
-Many Exhibitor APIs return a Result to indicate success or failure.
-
 h3. NameAndModifiedDate
 
+Used by the "Index":https://github.com/Netflix/exhibitor/wiki/REST-Index APIs.
 ```
 {
     "name": string,      // the file/index name
     "modifiedDate": long // an epoch
 }
 ```
-
-Used by the "Index":https://github.com/Netflix/exhibitor/wiki/REST-Index APIs.
 
 h3. State
 
@@ -31,5 +29,23 @@ h3. State
     "config": Config             // Shared Configuration (see the Config entity)
     
     // ... other values as needed ...
+}
+```
+
+h3. Config
+
+```
+{
+    "rollInProgress": boolean,            // is a rolling config change in progress
+    "rollStatus": string,                 // The status of the rolling config change
+    "rollPercentDone": int,
+    "hostname": string,                   // The hostname of this machine (not really a shared value but still returned here)
+    "serverId": int,                      // The ZooKeeper Server Id configured for this instance or -1
+    "logIndexDirectory": string,          // Path to store indexed logs
+    "zookeeperInstallDirectory": string,
+    "zookeeperDataDirectory": string,
+    "serversSpec": string,                // List of servers in the ensemble (see below for syntax)
+    "backupExtra": string,                // URL encoded values used for backing-up
+    "zooCfgExtra": string                 // URL encoded values to add to zoo.cfg file
 }
 ```
