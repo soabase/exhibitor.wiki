@@ -10,7 +10,7 @@
 ** "Config Provider":https://github.com/Netflix/exhibitor/wiki/Config-Provider
 ** "Backup Provider":https://github.com/Netflix/exhibitor/wiki/Backup-Provider
 * "Features":https://github.com/Netflix/exhibitor/wiki/Features
-* "Shared Configuration":https://github.com/Netflix/exhibitor/wiki/Shared-Configuration
+* [[Shared Configuration]]
 * Using Exhibitor
 ** "Configuration":https://github.com/Netflix/exhibitor/wiki/Configuration-UI
 ** "Control Panel":https://github.com/Netflix/exhibitor/wiki/Control-Panel-UI
