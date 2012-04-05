@@ -57,3 +57,5 @@ h3. Config
     "backupPeriodMs": int                 // Period in ms to perform backups
 }
 ```
+"serversSpec" is a comma separated list of servers in the form: <type>:<id>:<hostname>. The type is optional but can be "S" for standard (the default) or "O" for an observer. 
+
