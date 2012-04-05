@@ -1,1 +1,37 @@
-TBD
+All Exhibitor entities are received/returned as JSON.
+
+h3. Result
+
+```
+{
+    "succeeded": boolean,
+    "message": string,  // Any error message if succeeded is false
+}
+```
+
+Many Exhibitor APIs return a Result to indicate success or failure.
+
+h3. NameAndModifiedDate
+
+```
+{
+    "name": string,      // the file/index name
+    "modifiedDate": long // an epoch
+}
+```
+
+Used by the "Index":https://github.com/Netflix/exhibitor/wiki/REST-Index APIs.
+
+h3. State
+
+```
+{
+    "version": string,           // Exhibitor version
+    "running": boolean,          // is the ZooKeeper instance running
+    "rollInProgress": boolean,   // is a rolling config change in progress
+    "rollStatus": string,        // The status of the rolling config change
+    "rollPercentDone": int,
+    
+    // ... other values as needed ...
+}
+```
