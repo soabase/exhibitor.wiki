@@ -115,3 +115,16 @@ h3. SearchRequest
 |2|Delete|
 |3|Set Data|
 
+h3. SearchResult
+
+```
+{
+    docId: int,           // Lucene DocId
+    type: int,            // Operation type (see above)
+    path: string,         // ZK Path
+    date: string,         // Formatted date of operation
+    dataAsString: string, // The node payload as a string
+    dataBytes: string     // The node payload as hex
+}
+```
+
