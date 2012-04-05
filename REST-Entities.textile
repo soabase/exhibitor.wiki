@@ -87,3 +87,31 @@ This entity controls backup/restore/etc.
 |"default"|n/a|Starts a backup of the current set of ZooKeeper log files|
 |"path"|Path to a ZooKeeper log file|Starts a backup of the specified log file|
 
+h3. SearchId
+
+```
+{
+    id: string     // the Id
+}
+```
+
+h3. SearchRequest
+
+```
+{
+    indexName: string,    // Name of the index to search
+    pathPrefix: string,   // null or partial ZooKeeper path to search
+    firstDate: date,      // null or the beginning date for the search
+    secondDate: date,     // null or the ending date for the search
+    operationType: int,   // -1 or type of ZooKeeper operation (see below)
+    reuseHandle: string,  // if an existing search, the search Id
+    maxResults: int       // the maximum results to return
+}
+```
+
+|_. operationType|_. ZK Operation|
+|0|Create-Persistent|
+|1|Create-Ephemeral|
+|2|Delete|
+|3|Set Data|
+
