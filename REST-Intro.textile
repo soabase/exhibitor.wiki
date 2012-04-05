@@ -1,6 +1,7 @@
 Exhibitor is written as a REST application with a UI written to that REST API. Therefore, all features of Exhibitor can be controlled programmatically via REST if needed.
 
 h3. Entities
+
 Exhibitor uses a number of custom entities in its APIs. All entities are received and/or returned as JSON.
 
 h3. API Groups
