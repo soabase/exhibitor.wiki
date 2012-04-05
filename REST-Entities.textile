@@ -79,3 +79,11 @@ h3. NewIndexRequest
     backup: NameAndModifiedDate
 }
 ```
+
+This entity controls backup/restore/etc.
+
+||type||value|| ||
+|"backup"|n/a|Starts the indexing of a specified backup. The "backup" parameter specifies the backup to index.|
+|"default"|n/a|Starts a backup of the current set of ZooKeeper log files|
+|"path"|Path to a ZooKeeper log file|Starts a backup of the specified log file|
+
