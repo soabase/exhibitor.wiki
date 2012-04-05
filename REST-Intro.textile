@@ -1,4 +1,4 @@
-Exhibitor is written as a REST application with a UI written to that REST API. Therefore, all features of Exhibitor can be controlled programmatically via REST if needed.
+Exhibitor is written as a REST application with a UI which uses that REST API. Therefore, all features of Exhibitor can be controlled programmatically via REST if needed.
 
 h3. Entities
 
