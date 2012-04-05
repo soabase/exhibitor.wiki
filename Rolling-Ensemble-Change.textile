@@ -32,3 +32,6 @@ The rolling config change is accomplished via the [[Shared Configuration]]. When
 * The next instance in the rolling hostnames list will now notice the change and apply it.
 * Once the list has been fully processed, the rolling state is turned off and the master values are updated with the rolling values which will cause any remaining instances to see the new values.
 
+Notice that this method does not require a single worker instance to manage the roll. The fact that each instance polls for configuration changes allows each instance to manage the roll at the point that it applies to it.
+
+
