@@ -46,6 +46,14 @@ h3. Config
     "zookeeperDataDirectory": string,
     "serversSpec": string,                // List of servers in the ensemble (see below for syntax)
     "backupExtra": string,                // URL encoded values used for backing-up
-    "zooCfgExtra": string                 // URL encoded values to add to zoo.cfg file
+    "zooCfgExtra": string,                // URL encoded values to add to zoo.cfg file
+    "clientPort": int,                    // ZK client port (usually 2181)
+    "connectPort": int,                   // ZK connect port (usually 2888)
+    "electionPort": int,                  // ZK election port (usually 3888)
+    "checkMs": int,                       // How often to poll the ZK instance (in milliseconds)
+    "cleanPeriodMs": int,                 // Period in ms to perform log cleanup
+    "cleanupMaxFiles": int,               // Value to pass to PurgeTxnLog as max
+    "backupMaxStoreMs": int,              // Max age to save backups (in milliseconds)
+    "backupPeriodMs": int                 // Period in ms to perform backups
 }
 ```
