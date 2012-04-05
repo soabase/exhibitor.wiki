@@ -70,3 +70,12 @@ h3. Index
 }
 ```
 
+h3. NewIndexRequest
+
+```
+{
+    type: string,      // index type: see below for values
+    value: string,     // type->value: see below for values
+    backup: NameAndModifiedDate
+}
+```
