@@ -28,9 +28,7 @@ h3. State
 {
     "version": string,           // Exhibitor version
     "running": boolean,          // is the ZooKeeper instance running
-    "rollInProgress": boolean,   // is a rolling config change in progress
-    "rollStatus": string,        // The status of the rolling config change
-    "rollPercentDone": int,
+    "config": Config             // Shared Configuration (see the Config entity)
     
     // ... other values as needed ...
 }
