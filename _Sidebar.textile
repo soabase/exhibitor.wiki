@@ -18,3 +18,5 @@
 ** "Backup/Restore":https://github.com/Netflix/exhibitor/wiki/Restore-UI
 ** [[Rolling Ensemble Change]]
 ** [[Curator Integration]]
+* REST API
+** "Introduction":https://github.com/Netflix/exhibitor/wiki/REST-Intro
