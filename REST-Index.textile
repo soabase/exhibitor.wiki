@@ -56,10 +56,10 @@ Return the list of indexed transaction logs that are available.
 
 h3. releaseCache
 
-Release an open search handle.
+Release an open search id.
 
 |Method|GET|
-|URL|exhibitor/v1/index/release-cache/{index-name}/{search-handle}|
+|URL|exhibitor/v1/index/release-cache/{index-name}/{search-id}|
 |Argument|n/a|
 |Response|Result|
 
