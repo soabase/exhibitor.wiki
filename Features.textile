@@ -36,3 +36,7 @@ Exhibitor provides a graphical tree view of the ZooKeeper ZNode hierarchy.
 h3. Curator Integration
 
 Exhibitor and Curator (Cur/Ex!) can be configured to work together so that Curator instances are updated for changes in the ensemble. "Click here for details":https://github.com/Netflix/curator/wiki/Exhibitor-Integration.
+
+h3. Rich REST API
+
+Exhibitor exposes a REST API for programmatic integration. See [[REST Introduction]] for details.
