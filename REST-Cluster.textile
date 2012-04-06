@@ -107,4 +107,4 @@ Return the server list from the [[Shared Configuration]]/
 |Method|GET|
 |URL|exhibitor/v1/cluster/list|
 |Argument|n/a|
-|Response|Servers Array|
+|Response|Servers|
