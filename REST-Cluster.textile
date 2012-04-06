@@ -14,7 +14,7 @@ h3. remoteSetControlPanelSetting
 Turn on/off a control panel switch of the given instance in the ensemble.
 
 |Method|GET|
-|URL|exhibitor/v1/cluster/set/{type}/{value}|
+|URL|exhibitor/v1/cluster/set/{type}/{value}/{hostname}|
 |Argument|n/a|
 |Response|Result|
 
@@ -99,3 +99,12 @@ Return the Exhibitor log from the local instance.
 |URL|exhibitor/v1/cluster/log|
 |Argument|n/a|
 |Response|JSON string|
+
+h3. getCluster
+
+Return the server list from the [[Shared Configuration]]/
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/list|
+|Argument|n/a|
+|Response|Servers Array|
