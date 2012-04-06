@@ -26,6 +26,76 @@ Turn on/off a control panel switch of the given instance in the ensemble.
 
 value is a JSON boolean
 
+h3. remoteStopStartZooKeeper
 
+Restart the given instance in the ensemble.
 
-*TBD*
+|Method|GET|
+|URL|exhibitor/v1/cluster/restart/{hostname}|
+|Argument|n/a|
+|Response|Result|
+
+h3. remoteGetFourLetterWord
+
+Return the result of the ZooKeeper four letter word on the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/4ltr/{word}/{hostname}|
+|Argument|n/a|
+|Response|JSON string|
+
+h3. remoteGetLog
+
+Return the Exhibitor log from the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/log/{hostname}|
+|Argument|n/a|
+|Response|JSON string|
+
+h3. getStatus
+
+Returns the system state of the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/state|
+|Argument|n/a|
+|Response|ClusterState|
+
+h3. setControlPanelSetting
+
+Turn on/off a control panel switch of the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/set/{type}/{value}|
+|Argument|n/a|
+|Response|Result|
+
+See remoteSetControlPanelSetting for type/value description.
+
+h3. stopStartZooKeeper
+
+Restart the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/restart|
+|Argument|n/a|
+|Response|Result|
+
+h3. getFourLetterWord
+
+Return the result of the ZooKeeper four letter word on the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/4ltr/{word}|
+|Argument|n/a|
+|Response|JSON string|
+
+h3. getLog
+
+Return the Exhibitor log from the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/log|
+|Argument|n/a|
+|Response|JSON string|
