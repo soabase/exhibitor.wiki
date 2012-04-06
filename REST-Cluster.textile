@@ -102,7 +102,7 @@ Return the Exhibitor log from the local instance.
 
 h3. getCluster
 
-Return the server list from the [[Shared Configuration]]/
+Return the server list from the [[Shared Configuration]]
 
 |Method|GET|
 |URL|exhibitor/v1/cluster/list|
