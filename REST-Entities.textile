@@ -146,3 +146,14 @@ h3. ClusterState
 |4|UNLISTED_DOWN|
 |5|NO_RESTARTS_DOWN|
 
+h3. ClusterSwitches
+
+```
+{
+    "restarts": boolean,         // true if instance restarts are on
+    "unlistedRestarts": boolean, // true if unlisted instance restarts are on
+    "cleanup": boolean,          // true if the cleanup task is on
+    "backups": boolean           // true if the backup task is on
+}
+```
+
