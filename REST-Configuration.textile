@@ -1,8 +1,8 @@
 APIs concerning the Exhibitor [[Shared Configuration]]. See [[REST Entities]] for descriptions of any arguments/results.
 
-|_. API|_. URL|_. Method|_. Arguments|_. Result|_. Description|
-|getSystemState|exhibitor/v1/config/get-state|GET|n/a|State|Returns a complete system state. Can be polled periodically.|
-|setConfig|exhibitor/v1/config/set|POST|Config|Result|Change the config. IMPORTANT: this can cause instance restarts.|
-|setConfigRolling|exhibitor/v1/config/set-rolling|POST|Config|Result|Sets the given config as a rolling config and causes rolling configuration to begin.|
-|forceCommitRolling|exhibitor/v1/config/force-commit-rolling|GET|n/a|Result|Cancels the rolling config and sets the master config to the rolling config values.|
-|rollbackRolling|exhibitor/v1/config/rollback-rolling|GET|n/a|Result|Cancels the rolling config and leaves the master config as is.|
+|_. API|_. URL/Method|_. Arguments|_. Result|_. Description|
+|getSystemState|GET<br>exhibitor/v1/config/get-state|n/a|State|Returns a complete system state. Can be polled periodically.|
+|setConfig|POST<br>exhibitor/v1/config/set|Config|Result|Change the config. IMPORTANT: this can cause instance restarts.|
+|setConfigRolling|POST<br>exhibitor/v1/config/set-rolling|Config|Result|Sets the given config as a rolling config and causes rolling configuration to begin.|
+|forceCommitRolling|GET<br>exhibitor/v1/config/force-commit-rolling|n/a|Result|Cancels the rolling config and sets the master config to the rolling config values.|
+|rollbackRolling|GET<br>exhibitor/v1/config/rollback-rolling|n/a|Result|Cancels the rolling config and leaves the master config as is.|
