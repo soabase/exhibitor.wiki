@@ -157,3 +157,11 @@ h3. ClusterSwitches
 }
 ```
 
+h3. Servers
+
+```
+{
+    "servers": string[],       // array of server hostnames
+    "port": int                // the ZooKeeper client port
+}
+```
