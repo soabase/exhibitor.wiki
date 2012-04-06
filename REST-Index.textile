@@ -44,3 +44,31 @@ Apply a search result to ZooKeeper. IMPORTANT: this changes data in the ZooKeepe
 |URL|exhibitor/v1/index/restore/{index-name}/{doc-id}|
 |Argument|n/a|
 |Response|Result|
+
+h3. getIndexedLogs
+
+Return the list of indexed transaction logs that are available.
+
+|Method|GET|
+|URL|exhibitor/v1/index/indexed-logs|
+|Argument|n/a|
+|Response|Index[]|
+
+h3. releaseCache
+
+Release an open search handle.
+
+|Method|GET|
+|URL|exhibitor/v1/index/release-cache/{index-name}/{search-handle}|
+|Argument|n/a|
+|Response|Result|
+
+h3. cacheSearch
+
+Start a new search.
+
+|Method|POST|
+|URL|exhibitor/v1/index/cache-search|
+|Argument|SearchRequest|
+|Response|SearchId|
+
