@@ -2,12 +2,12 @@ APIs concerning the ZooKeeper ensemble instances. See [[REST Entities]] for desc
 
 h3. remoteGetStatus
 
+Returns the system state of any instance in the ensemble. A remote call to the instance is made.
+
 |Method|GET|
 |URL|exhibitor/v1/cluster/state/{hostname}|
 |Argument|n/a|
-|Result|ClusterState|
-
-Returns the system state of any instance in the ensemble. A remote call to the instance is made.
+|Response|ClusterState|
 
 
 *TBD*
