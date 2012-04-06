@@ -2,46 +2,46 @@ APIs concerning the Exhibitor [[Shared Configuration]]. See [[REST Entities]] fo
 
 h3. getSystemState
 
+Returns a complete system state. Can be polled periodically.
+
 |Method|GET|
 |URL|exhibitor/v1/config/get-state|
 |Argument|n/a|
 |Response|State|
 
-Returns a complete system state. Can be polled periodically.
-
 h3. setConfig
+
+Change the config. IMPORTANT: this can cause instance restarts.
 
 |Method|POST|
 |URL|exhibitor/v1/config/set|
 |Argument|Config|
 |Response|Result|
 
-Change the config. IMPORTANT: this can cause instance restarts.
-
 h3. setConfigRolling
+
+Sets the given config as a rolling config and causes rolling configuration to begin.
 
 |Method|POST|
 |URL|exhibitor/v1/config/set-rolling|
 |Argument|Config|
 |Response|Result|
 
-Sets the given config as a rolling config and causes rolling configuration to begin.
-
 h3. forceCommitRolling
+
+Cancels the rolling config and sets the master config to the rolling config values.
 
 |Method|GET|
 |URL|exhibitor/v1/config/force-commit-rolling|
 |Argument|n/a|
 |Response|Result|
 
-Cancels the rolling config and sets the master config to the rolling config values.
-
 h3. rollbackRolling
+
+Cancels the rolling config and leaves the master config as is.
 
 |Method|GET|
 |URL|exhibitor/v1/config/rollback-rolling|
 |Argument|n/a|
 |Response|Result|
-
-Cancels the rolling config and leaves the master config as is.
 
