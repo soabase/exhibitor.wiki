@@ -13,6 +13,7 @@ Exhibitor is a Java supervisor system for ZooKeeper. It provides a number of fea
 * Performs periodic backups
 * Perform periodic cleaning of ZK log directory
 * A GUI explorer for viewing ZK nodes
+* A rich REST API
 
 h1. Requirements/Prerequisites
 
