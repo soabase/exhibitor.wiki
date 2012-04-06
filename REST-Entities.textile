@@ -12,7 +12,6 @@ Many Exhibitor APIs return a Result to indicate success or failure.
 
 h3. NameAndModifiedDate
 
-Used by the "Index":https://github.com/Netflix/exhibitor/wiki/REST-Index APIs.
 ```
 {
     "name": string,      // the file/index name
