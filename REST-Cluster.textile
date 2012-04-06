@@ -1,15 +1,15 @@
 APIs concerning the ZooKeeper ensemble instances. See [[REST Entities]] for descriptions of any arguments/results.
 
-|_. API|_. URL/Method|_. Arguments/Result|_. Description|
-|remoteGetStatus|GET<br>exhibitor/v1/cluster/state/{hostname}|In: n/a<br>Out: ClusterState|Returns the system state of any instance in the ensemble. A remote call to the instance is made.|
-|remoteStopStartZooKeeper|GET<br>exhibitor/v1/cluster/restart/{hostname}|In: n/a<br>Out: Result|Restart the instance with the given hostname.|
-|remoteGetFourLetterWord|GET<br>exhibitor/v1/cluster/4ltr/{word}/{hostname}|In: n/a<br>Out: JSON string|Execute a ZK four letter word on the instance with the given hostname.|
-|remoteGetLog|GET<br>exhibitor/v1/cluster/log/{hostname}|In: n/a:<br>Out: JSON string|Return the Exhibitor log from the instance with the given hostname.|
-|getStatus|GET<br>exhibitor/v1/cluster/state|In: n/a<br>Out: ClusterState|Returns the system state of the local instance.|
-|stopStartZooKeeper|GET<br>exhibitor/v1/cluster/restart|In: n/a<br>Out: Result|Restart the local instance.|
-|getFourLetterWord|GET<br>exhibitor/v1/cluster/4ltr/{word}|In: n/a<br>Out: JSON string|Execute a ZK four letter word on the local instance|
-|getLog|GET<br>exhibitor/v1/cluster/log|In: n/a:<br>Out: JSON string|Return the Exhibitor log from the local instance.|
-|remoteGetStatus|GET<br>exhibitor/v1/cluster/state/{hostname}|In: n/a<br>Out: State|Returns|
-|remoteGetStatus|GET<br>exhibitor/v1/cluster/state/{hostname}|In: n/a<br>Out: State|Returns|
+|_. API|_. URL/Method|_. Arguments/Result/Description|
+|remoteGetStatus|GET<br>exhibitor/v1/cluster/state/{hostname}|In: n/a<br>Out: ClusterState<br>Returns the system state of any instance in the ensemble. A remote call to the instance is made.|
+|remoteStopStartZooKeeper|GET<br>exhibitor/v1/cluster/restart/{hostname}|In: n/a<br>Out: Result<br>Restart the instance with the given hostname.|
+|remoteGetFourLetterWord|GET<br>exhibitor/v1/cluster/4ltr/{word}/{hostname}|In: n/a<br>Out: JSON string<br>Execute a ZK four letter word on the instance with the given hostname.|
+|remoteGetLog|GET<br>exhibitor/v1/cluster/log/{hostname}|In: n/a:<br>Out: JSON string<br>Return the Exhibitor log from the instance with the given hostname.|
+|getStatus|GET<br>exhibitor/v1/cluster/state|In: n/a<br>Out: ClusterState<br>Returns the system state of the local instance.|
+|stopStartZooKeeper|GET<br>exhibitor/v1/cluster/restart|In: n/a<br>Out: Result<br>Restart the local instance.|
+|getFourLetterWord|GET<br>exhibitor/v1/cluster/4ltr/{word}|In: n/a<br>Out: JSON string<br>Execute a ZK four letter word on the local instance|
+|getLog|GET<br>exhibitor/v1/cluster/log|In: n/a:<br>Out: JSON string<br>Return the Exhibitor log from the local instance.|
+|remoteGetStatus|GET<br>exhibitor/v1/cluster/state/{hostname}|In: n/a<br>Out: State<br>Returns|
+|remoteGetStatus|GET<br>exhibitor/v1/cluster/state/{hostname}|In: n/a<br>Out: State<br>Returns|
 
 TBD
