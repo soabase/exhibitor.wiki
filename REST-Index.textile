@@ -1,1 +1,46 @@
-TBD
+APIs concerning the backup, restore and searching of ZooKeeper transaction logs. See [[REST Entities]] for descriptions of any arguments/results.
+
+h3. newIndex
+
+Create a new Lucene index for a transaction log.
+
+|Method|POST|
+|URL|exhibitor/v1/index/new-index|
+|Argument|NewIndexRequest|
+|Response|Result|
+
+h3. deleteIndex
+
+Delete a previously created index.
+
+|Method|DELETE|
+|URL|exhibitor/v1/index/{index-name}|
+|Argument|n/a|
+|Response|Result|
+
+h3. getAvailableBackups
+
+Return the previously backed-up transaction logs.
+
+|Method|GET|
+|URL|exhibitor/v1/index/get-backups|
+|Argument|n/a|
+|Response|NameAndModifiedDate[]|
+
+h3. getResult
+
+Given an existing search, return details about the specified result.
+
+|Method|GET|
+|URL|exhibitor/v1/index/get/{index-name}/{doc-id}|
+|Argument|n/a|
+|Response|SearchResult|
+
+h3. recover
+
+Apply a search result to ZooKeeper. IMPORTANT: this changes data in the ZooKeeper instance.
+
+|Method|GET|
+|URL|exhibitor/v1/index/restore/{index-name}/{doc-id}|
+|Argument|n/a|
+|Response|Result|
