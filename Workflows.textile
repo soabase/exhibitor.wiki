@@ -2,7 +2,7 @@
 
 h3. Bringing up an initial ZooKeeper ensemble
 
-Install both ZooKeeper and Exhibitor on each of the instances in the ensemble. The directory use on the instances should be identical: i.e. same paths for ZooKeeper and Exhibitor. Once Exhibitor is running one any of the instances, open the Exhibitor UI and fill out the configuration. Because of [[Shared Configuration]] the other instances will also see the configuration.
+Install both ZooKeeper and Exhibitor on each of the instances in the ensemble. The directory use on the instances should be identical: i.e. same paths for ZooKeeper and Exhibitor. Once Exhibitor is running on any of the instances, open the Exhibitor UI and fill out the configuration. Because of [[Shared Configuration]] the other instances will also see the configuration.
 
 h3. Add a new instance to the ensemble
 
