@@ -1,6 +1,6 @@
 h3. Background
 
-ZooKeeper ensembles are statically configured and difficult to change once running. Exhibitor makes changing the servers in the ensemble a lot easier by support Rolling Configuration Changes.
+ZooKeeper ensembles are statically configured and difficult to change once running. Exhibitor makes changing the servers in the ensemble a lot easier via Rolling Configuration Changes support.
 
 When you make a change in configuration that requires ZooKeeper instances to be restarted, you'll be offered to make the change all at once or as a "Rolling Release". In a rolling release, the config changes are applied to each ZooKeeper instance one at a time. This will keep the ZooKeeper ensemble in quorum and available while the change is made. During the rolling release you'll see this message on the Config tab:
 
@@ -21,5 +21,4 @@ The rolling config change is accomplished via the [[Shared Configuration]]. When
 * Once the list has been fully processed, the rolling state is turned off and the master values are updated with the rolling values which will cause any remaining instances to see the new values.
 
 Notice that this method does not require a single worker instance to manage the roll. The fact that each instance polls for configuration changes allows each instance to manage the roll at the point that it applies to it.
-
 
