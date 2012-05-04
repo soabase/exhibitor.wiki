@@ -36,15 +36,6 @@ Given an existing search, return details about the specified result.
 |Argument|n/a|
 |Response|SearchResult|
 
-h3. recover
-
-Apply a search result to ZooKeeper. IMPORTANT: this changes data in the ZooKeeper instance.
-
-|Method|GET|
-|URL|exhibitor/v1/index/restore/{index-name}/{doc-id}|
-|Argument|n/a|
-|Response|Result|
-
 h3. getIndexedLogs
 
 Return the list of indexed transaction logs that are available.
