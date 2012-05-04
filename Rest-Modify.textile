@@ -6,8 +6,10 @@ Create or update a ZNode. If the node doesn't exist it is created. If it does ex
 
 |Method|PUT|
 |URL|exhibitor/v1/explorer/znode/{path:.*}|
-|Argument|n/a|
+|Argument|BinaryString* (i.e. the node data)|
 |Response|Result|
+
+*BinaryString is a JSON string consisting of hex values. E.g. "AF1023DD".
 
 Optional headers for tracking/logging:
 
