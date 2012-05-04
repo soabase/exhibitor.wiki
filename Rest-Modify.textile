@@ -19,7 +19,7 @@ Optional headers for tracking/logging:
 
 h3. deleteNode
 
-Delete a ZNode. The path in the REST URL corresponds to the ZNode to be updated/created. E.g. "exhibitor/v1/explorer/znode/foo/bar/snafu" corresponds to the ZNode: "/foo/bar/snafu".
+Delete a ZNode. The path in the REST URL corresponds to the ZNode to be deleted. E.g. "exhibitor/v1/explorer/znode/foo/bar/snafu" corresponds to the ZNode: "/foo/bar/snafu".
 
 |Method|DELETE|
 |URL|exhibitor/v1/explorer/znode/{path:.*}|
