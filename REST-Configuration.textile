@@ -2,7 +2,7 @@ APIs concerning the Exhibitor [[Shared Configuration]]. See [[REST Entities]] fo
 
 h3. getSystemState
 
-Returns a complete system state. Can be polled periodically.
+Returns a complete system state. Can be polled periodically. NOTE: This API sets the ETag response header and respects the "If-None-Match" request header.
 
 |Method|GET|
 |URL|exhibitor/v1/config/get-state|
