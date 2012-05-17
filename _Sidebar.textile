@@ -16,6 +16,7 @@
 ** "Control Panel":https://github.com/Netflix/exhibitor/wiki/Control-Panel-UI
 ** "Explorer":https://github.com/Netflix/exhibitor/wiki/Explorer-UI
 ** "Backup/Restore":https://github.com/Netflix/exhibitor/wiki/Restore-UI
+** [[Modify ZooKeeper Data]]
 ** [[Rolling Ensemble Change]]
 ** [[Workflows]]
 ** [[Curator Integration]]
