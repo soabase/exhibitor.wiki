@@ -18,6 +18,7 @@
 ** "Backup/Restore":https://github.com/Netflix/exhibitor/wiki/Restore-UI
 ** [[Modify ZooKeeper Data]]
 ** [[Rolling Ensemble Change]]
+** [[Lock Analyzer]]
 ** [[Workflows]]
 ** [[Curator Integration]]
 * REST API
