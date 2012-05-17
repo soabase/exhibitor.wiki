@@ -33,6 +33,12 @@ h3. Visualizer
 
 Exhibitor provides a graphical tree view of the ZooKeeper ZNode hierarchy.
 
+h3. ZooKeeper Data Mutation
+When enabled, Exhibitor can create/update/delete nodes in the ZooKeeper hierarchy.
+
+h3. Deadlock Detection
+When using the Curator Lock recipes (or similar) Exhibitor can analyze a set of ZNodes that represent locks and determine if there is a potential deadlock.
+
 h3. Curator Integration
 
 Exhibitor and Curator (Cur/Ex!) can be configured to work together so that Curator instances are updated for changes in the ensemble. "Click here for details":https://github.com/Netflix/curator/wiki/Exhibitor-Integration.
