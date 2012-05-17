@@ -169,9 +169,17 @@ h3. PathAnalysisRequest
 
 ```
 {
-    "max": int,               // path for the lock. Either the parent path 
-                              // or one of the lock ZNodes
-    "path": string            // max locks for this path. i.e. a mutex has 
-                              // a max of 1, a semaphore has a max of 1 - n.
+    "max": int,               // path for the lock. Either the parent path or one of the lock ZNodes
+    "path": string            // max locks for this path. i.e. a mutex has a max of 1, a semaphore has a max of 1 - n.
+}
+```
+
+h3. PathAnalysisNode
+
+```
+{
+    "path": string,          // the analyzed path 
+    "max": int,              // the max locks for the path
+    "childIds": string[]     // Array of process IDs of the path. The first "max" IDs are deemed to own the lock.
 }
 ```
