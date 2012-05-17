@@ -14,12 +14,27 @@ To assemble Exhibitor with Maven:
 > mvn assembly:single
 ```
 
-Maven should create a directory named target and a file named "exhibitor-1.0-jar-with-dependencies.jar". To test the JAR, enter:
+Maven should create a directory named "target" and a file named "exhibitor-1.0-jar-with-dependencies.jar". To test the JAR, enter:
 ```
 > java -jar target/exhibitor-1.0-jar-with-dependencies.jar --help
 ```
+
 You should see help for the Exhibitor command line options.
 
 h3. Gradle
 
-TBD
+To assemble Exhibitor with Gradle:
+
+* Download "this build file":https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/gradle/build.gradle into a new directory. 
+* cd into the new directory
+* Edit the file if needed
+* From a command prompt enter:
+```
+> gradle jar
+```
+
+Gradle should create a directory named "build/libs" and a file named "exhibitor-1.0.jar". To test the JAR, enter:
+```
+> java -jar build/libs/exhibitor-1.0.jar --help
+```
+You should see help for the Exhibitor command line options.

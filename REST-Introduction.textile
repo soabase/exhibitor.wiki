@@ -1,0 +1,14 @@
+Exhibitor is written as a REST application with a UI which uses that REST API. Therefore, all features of Exhibitor can be controlled programmatically via REST.
+
+h3. Entities
+
+Exhibitor uses a number of custom "entities":https://github.com/Netflix/exhibitor/wiki/REST-Entities in its APIs. All entities are received and/or returned as JSON.
+
+h3. API Groups
+
+The API is broken into a few groups:
+
+|"Cluster":https://github.com/Netflix/exhibitor/wiki/REST-Cluster|APIs for dealing with the ZooKeeper ensemble|
+|"Configuration":https://github.com/Netflix/exhibitor/wiki/REST-Configuration|APIs to manage the [Shared Configuration]|
+|"Index":https://github.com/Netflix/exhibitor/wiki/REST-Index|APIs to manage the backup/indexing of the ZooKeeper transaction logs|
+|"Modify":https://github.com/Netflix/exhibitor/wiki/REST-Modify|APIs to modify ZooKeeper nodes/data|

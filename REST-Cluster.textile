@@ -1,0 +1,110 @@
+APIs concerning the ZooKeeper ensemble instances. See [[REST Entities]] for descriptions of any arguments/results.
+
+h3. remoteGetStatus
+
+Returns the system state of the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/state/{hostname}|
+|Argument|n/a|
+|Response|ClusterState|
+
+h3. remoteSetControlPanelSetting
+
+Turn on/off a control panel switch of the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/set/{type}/{value}/{hostname}|
+|Argument|n/a|
+|Response|Result|
+
+|_. type|_. |
+|"restarts"|Instance restarts|
+|"unlistedRestarts"|Unlisted instance restarts|
+|"cleanup"|The log file cleanup task|
+|"backups"|The log file backup task|
+
+value is a JSON boolean
+
+h3. remoteStopStartZooKeeper
+
+Restart the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/restart/{hostname}|
+|Argument|n/a|
+|Response|Result|
+
+h3. remoteGetFourLetterWord
+
+Return the result of the ZooKeeper four letter word on the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/4ltr/{word}/{hostname}|
+|Argument|n/a|
+|Response|JSON string|
+
+h3. remoteGetLog
+
+Return the Exhibitor log from the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/log/{hostname}|
+|Argument|n/a|
+|Response|JSON string|
+
+h3. getStatus
+
+Returns the system state of the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/state|
+|Argument|n/a|
+|Response|ClusterState|
+
+h3. setControlPanelSetting
+
+Turn on/off a control panel switch of the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/set/{type}/{value}|
+|Argument|n/a|
+|Response|Result|
+
+See remoteSetControlPanelSetting for type/value description.
+
+h3. stopStartZooKeeper
+
+Restart the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/restart|
+|Argument|n/a|
+|Response|Result|
+
+h3. getFourLetterWord
+
+Return the result of the ZooKeeper four letter word on the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/4ltr/{word}|
+|Argument|n/a|
+|Response|JSON string|
+
+h3. getLog
+
+Return the Exhibitor log from the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/log|
+|Argument|n/a|
+|Response|JSON string|
+
+h3. getCluster
+
+Return the server list from the [[Shared Configuration]]
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/list|
+|Argument|n/a|
+|Response|Servers|

@@ -25,7 +25,26 @@ Exhibitor attempts to present a single console for your entire ZooKeeper ensembl
 |Servers|List of servers/server-ids in the ensemble|
 |Additional Config|Additional fields/values to store in zoo.cfg|
 
+h3. Rolling Ensemble Changes
+
+Exhibitor can update the servers in the ensemble in a rolling fashion so that the ZooKeeper ensemble can stay up and in quorum while the changes are being made.
 
 h3. Visualizer
 
 Exhibitor provides a graphical tree view of the ZooKeeper ZNode hierarchy.
+
+h3. ZooKeeper Data Mutation
+
+When enabled, Exhibitor can create/update/delete nodes in the ZooKeeper hierarchy.
+
+h3. Deadlock Detection
+
+When using the Curator Lock recipes (or similar) Exhibitor can analyze a set of ZNodes that represent locks and determine if there is a potential deadlock.
+
+h3. Curator Integration
+
+Exhibitor and Curator (Cur/Ex!) can be configured to work together so that Curator instances are updated for changes in the ensemble. "Click here for details":https://github.com/Netflix/curator/wiki/Exhibitor-Integration.
+
+h3. Rich REST API
+
+Exhibitor exposes a REST API for programmatic integration. See [[REST Introduction]] for details.

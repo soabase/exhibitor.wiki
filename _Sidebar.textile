@@ -10,10 +10,19 @@
 ** "Config Provider":https://github.com/Netflix/exhibitor/wiki/Config-Provider
 ** "Backup Provider":https://github.com/Netflix/exhibitor/wiki/Backup-Provider
 * "Features":https://github.com/Netflix/exhibitor/wiki/Features
-* "Shared Configuration":https://github.com/Netflix/exhibitor/wiki/Shared-Configuration
+* [[Shared Configuration]]
 * Using Exhibitor
 ** "Configuration":https://github.com/Netflix/exhibitor/wiki/Configuration-UI
 ** "Control Panel":https://github.com/Netflix/exhibitor/wiki/Control-Panel-UI
 ** "Explorer":https://github.com/Netflix/exhibitor/wiki/Explorer-UI
 ** "Backup/Restore":https://github.com/Netflix/exhibitor/wiki/Restore-UI
 ** [[Rolling Ensemble Change]]
+** [[Workflows]]
+** [[Curator Integration]]
+* REST API
+** "Introduction":https://github.com/Netflix/exhibitor/wiki/REST-Introduction
+** "Entities":https://github.com/Netflix/exhibitor/wiki/REST-Entities
+** "Cluster APIs":https://github.com/Netflix/exhibitor/wiki/REST-Cluster
+** "Configuration APIs":https://github.com/Netflix/exhibitor/wiki/REST-Configuration
+** "Index APIs":https://github.com/Netflix/exhibitor/wiki/REST-Index
+** "Modify/Analyze APIs":https://github.com/Netflix/exhibitor/wiki/REST-Modify
