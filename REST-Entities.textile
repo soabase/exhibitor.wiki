@@ -164,3 +164,14 @@ h3. Servers
     "port": int                // the ZooKeeper client port
 }
 ```
+
+h3. PathAnalysisRequest
+
+```
+{
+    "max": int,               // path for the lock. Either the parent path 
+                              // or one of the lock ZNodes
+    "path": string            // max locks for this path. i.e. a mutex has 
+                              // a max of 1, a semaphore has a max of 1 - n.
+}
+```
