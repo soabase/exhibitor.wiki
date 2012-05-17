@@ -183,3 +183,21 @@ h3. PathAnalysisNode
     "childIds": string[]     // Array of process IDs of the path. The first "max" IDs are deemed to own the lock.
 }
 ```
+
+h3. IdList
+
+```
+{
+    "ids": string[]      // Array of process IDs
+}
+```
+
+h3. PathAnalysis
+
+```
+{
+    "error": string,                // any analysis errors or an empty string
+    "nodes": PathAnalysisNode[],    // the nodes/paths that were analyzed
+    "possibleCycles": IdList[]      // Array potential deadlocks. Lists the nodes/paths and process IDs involved in the deadlock.
+}
+```
