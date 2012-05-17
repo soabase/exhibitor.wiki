@@ -25,4 +25,4 @@
 ** "Cluster APIs":https://github.com/Netflix/exhibitor/wiki/REST-Cluster
 ** "Configuration APIs":https://github.com/Netflix/exhibitor/wiki/REST-Configuration
 ** "Index APIs":https://github.com/Netflix/exhibitor/wiki/REST-Index
-** "Modify APIs":https://github.com/Netflix/exhibitor/wiki/REST-Modify
+** "Modify/Analyze APIs":https://github.com/Netflix/exhibitor/wiki/REST-Modify
