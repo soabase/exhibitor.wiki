@@ -201,3 +201,12 @@ h3. PathAnalysis
     "possibleCycles": IdList[]      // Array potential deadlocks. Lists the nodes/paths and process IDs involved in the deadlock.
 }
 ```
+
+h3. UsageListingRequest
+
+```
+{
+    "maxChildrenForTraversal": int,  // Paths with this many child or greater will not be traversed
+    "startPath": string              // Path to start at
+}
+```
