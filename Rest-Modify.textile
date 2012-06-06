@@ -41,3 +41,13 @@ Analyze a set of paths assuming they are Curator Lock paths and return details a
 |URL|exhibitor/v1/explorer/analyze|
 |Argument|PathAnalysisRequest[]|
 |Response|PathAnalysisNode[]|
+
+h3. usageListing
+
+Produces a detailed listing from a starting path showing all the paths, creation time, immediate children count and deep children count.
+
+|Method|POST|
+|URL|exhibitor/v1/explorer/usage-listing|
+|Argument|UsageListingRequest|
+|Response|<i>tab delimited text file</i>|
+
