@@ -1,1 +1,7 @@
+Exhibitor relies on shared configuration. Please see the separate wiki on [[Shared Configuration]].
+
+!https://github.com/Netflix/exhibitor/wiki/assets/auto-manage.png(Configuration)!
+
+*Details*
+
 TBD
