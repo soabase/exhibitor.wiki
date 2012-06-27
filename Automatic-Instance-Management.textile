@@ -9,4 +9,4 @@ When Automatic Instance Management is enabled:
 <li>New instances will automatically add themselves to the ZooKeeper ensemble.</li>
 <li>Instances in the configured servers list that appear to be no longer operating will be removed from the ZooKeeper ensemble</li>
 
-The above changes are performed by doing a [[Rolling Ensemble Change]]. Options for the automatic management can be set on the [[Shared Configuration]] page.
+The above changes are performed by doing a [[Rolling Ensemble Change]]. Options for the automatic management can be set on the [[Configuration]] page.
