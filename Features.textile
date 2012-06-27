@@ -29,6 +29,10 @@ h3. Rolling Ensemble Changes
 
 Exhibitor can update the servers in the ensemble in a rolling fashion so that the ZooKeeper ensemble can stay up and in quorum while the changes are being made.
 
+h3. Automatic Instance Management
+
+Exhibitor can be configured to automatically add new instances to the ensemble and remove stale instances. This enables touchless and turn-key management of a ZooKeeper cluster.
+
 h3. Visualizer
 
 Exhibitor provides a graphical tree view of the ZooKeeper ZNode hierarchy.
