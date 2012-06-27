@@ -13,8 +13,8 @@ Exhibitor relies on shared configuration. Please see the separate wiki on [[Shar
 |_.Configuration|_.Description|
 |Servers|List of servers in the ensemble (comma separated). Each server should be in the form [Type]:[Server Id]:[Hostname]. The type should be either "S" for a standard server or "O" for an observer instance.|
 |Additional Config|Any additional values to add to zoo.cfg|
-|java.env script||
-|log4j.properties||
+|java.env script|TBD|
+|log4j.properties|TBD|
 
 *Ports Configuration*
 
@@ -24,8 +24,9 @@ Exhibitor relies on shared configuration. Please see the separate wiki on [[Shar
 |Election Port|The ZooKeeper election port (usually 3888)|
 
 *Automatic Instance Management Configuration*
-|Dead Instance Threshold||
-|Observer Threshold||
+
+|Dead Instance Threshold|TBD|
+|Observer Threshold|TBD|
 
 *Miscellaneous Configuration*
 
@@ -53,4 +54,3 @@ The remaining config depends on what type of Backup you have selected.
 |S3 Bucket Name|The S3 bucket to use|
 |Max Retries|Maximum retries when uploading/downloading S3 data|
 |Retry Sleep|Sleep time in milliseconds when retrying|
-
