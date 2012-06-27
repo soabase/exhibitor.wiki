@@ -13,8 +13,8 @@ Exhibitor relies on shared configuration. Please see the separate wiki on [[Shar
 |_.Configuration|_.Description|
 |Servers|List of servers in the ensemble (comma separated). Each server should be in the form [Type]:[Server Id]:[Hostname]. The type should be either "S" for a standard server or "O" for an observer instance.|
 |Additional Config|Any additional values to add to zoo.cfg|
-|java.env script|TBD|
-|log4j.properties|TBD|
+|java.env script|Script to write as the "java.env" file which gets executed as part of the ZooKeeper start script. Optional - leave blank for no file.|
+|log4j.properties|Contents of the log4j.properties file. Optional - leave blank for no file.|
 
 *Ports Configuration*
 
@@ -25,8 +25,8 @@ Exhibitor relies on shared configuration. Please see the separate wiki on [[Shar
 
 *Automatic Instance Management Configuration*
 
-|Dead Instance Threshold|TBD|
-|Observer Threshold|TBD|
+|Dead Instance Threshold|The number of milliseconds to consider an instance dead and, thus, a candidate for automatic instance cleanup.|
+|Observer Threshold|Marks which instances are made Observers by automatic instance management. Instances below this number are normal instances. Instances from this number and up are Observers.|
 
 *Miscellaneous Configuration*
 
