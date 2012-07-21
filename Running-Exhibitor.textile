@@ -19,7 +19,7 @@ Exhibitor relies on *shared* configuration (see the separate wiki on [[Shared Co
 _Shared File_
 
 |_.Option|_.Description|
-|<code>--filesystemconfig</code>|Path to store shared configuration. Exhibitor uses file system locks so you should specify a file on a shared server.|
+|<code>--fsconfigdir</code>|Path to store shared configuration. Exhibitor uses file system locks so you should specify a file on a shared server.|
 
 _Amazon S3_
 
