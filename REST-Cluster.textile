@@ -108,3 +108,12 @@ Return the server list from the [[Shared Configuration]]
 |URL|exhibitor/v1/cluster/list|
 |Argument|n/a|
 |Response|Servers|
+
+h3. shutdown
+
+Shutdown the Exhibitor instance
+
+|Method|GET|
+|URL|exhibitor/v1/ui/shutdown|
+|Argument|n/a|
+|Response|n/a|
