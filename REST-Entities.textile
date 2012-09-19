@@ -142,8 +142,22 @@ h3. ClusterState
 |1|DOWN|
 |2|NOT_SERVING|
 |3|SERVING|
-|4|UNLISTED_DOWN|
-|5|NO_RESTARTS_DOWN|
+
+h3. ServerStatus
+
+```
+{
+    hostname: the server's hostname,
+    state: int,                 // State code: see below
+    description: string         // State description
+}
+```
+
+|_. state|_. |
+|0|LATENT|
+|1|DOWN|
+|2|NOT_SERVING|
+|3|SERVING|
 
 h3. ClusterSwitches
 
