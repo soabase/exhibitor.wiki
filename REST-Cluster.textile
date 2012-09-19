@@ -1,5 +1,14 @@
 APIs concerning the ZooKeeper ensemble instances. See [[REST Entities]] for descriptions of any arguments/results.
 
+h3. status
+
+Returns the status of the entire cluster. NOTE: this will cause Exhibitor to make a REST call to each of the servers.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/status|
+|Argument|n/a|
+|Response|ServerStatus[]|
+
 h3. remoteGetStatus
 
 Returns the system state of the given instance in the ensemble.
