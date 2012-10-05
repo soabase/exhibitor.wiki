@@ -44,6 +44,24 @@ Restart the given instance in the ensemble.
 |Argument|n/a|
 |Response|Result|
 
+h3. remoteStopZooKeeper
+
+Stop the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/stop/{hostname}|
+|Argument|n/a|
+|Response|Result|
+
+h3. remoteStartZooKeeper
+
+Start the given instance in the ensemble.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/start/{hostname}|
+|Argument|n/a|
+|Response|Result|
+
 h3. remoteGetFourLetterWord
 
 Return the result of the ZooKeeper four letter word on the given instance in the ensemble.
@@ -88,6 +106,24 @@ Restart the local instance.
 
 |Method|GET|
 |URL|exhibitor/v1/cluster/restart|
+|Argument|n/a|
+|Response|Result|
+
+h3. stopZooKeeper
+
+Stop the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/stop|
+|Argument|n/a|
+|Response|Result|
+
+h3. startZooKeeper
+
+Start the local instance.
+
+|Method|GET|
+|URL|exhibitor/v1/cluster/start|
 |Argument|n/a|
 |Response|Result|
 
