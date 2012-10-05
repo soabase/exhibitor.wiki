@@ -1,3 +1,5 @@
+*NOTE: This wiki is out of date and will be updated soon*
+
 Once built, Exhibitor is completely self-contained and can be run from the command line:
 ```
 java -jar <path>/exhibitor-xxx.jar
