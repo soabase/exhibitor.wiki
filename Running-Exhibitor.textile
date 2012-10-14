@@ -10,7 +10,7 @@ The above describes running with the default configuration, however you'll likel
 
 Here is the current set of options:
 
-```
+<pre>
  -?,--help                     Print this help
  -c,--configtype <arg>         Defines which configuration type you want
                                to use. Choices are: "file", "s3",
@@ -111,4 +111,4 @@ Here is the current set of options:
                         read, write, create, delete, admin
     --aclscheme <arg>   Enable ACL for Exhibitor's internal ZooKeeper
                         connection. This sets the ACL's Scheme.
-```
+</pre>
