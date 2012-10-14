@@ -2,44 +2,113 @@
 
 Once built, Exhibitor is completely self-contained and can be run from the command line:
 ```
-java -jar <path>/exhibitor-xxx.jar
+java -jar <path>/exhibitor-xxx.jar -c file
 ```
 You can test that it's running correctly by going to this URL in a browser: "http://localhost:8080/exhibitor/v1/ui/index.html":http://localhost:8080/exhibitor/v1/ui/index.html
 
 The above describes running with the default configuration, however you'll likely need to customize some of the defaults. Exhibitor accepts several command line options (the complete list is shown when run with <code>--help</code>).
 
-*General:*
+Here is the current set of options:
 
-|_.Option|_.Default|_.Description|
-|<code>--port</code>|8080|Port for Exhibitor's HTTP Server|
-|<code>--hostname</code>|<code>InetAddress.getLocalHost().getHostName()</code>|Hostname of this machine/JVM. This is used when configuring the ZooKeeper ensemble.|
+```
+ -?,--help                     Print this help
+ -c,--configtype <arg>         Defines which configuration type you want
+                               to use. Choices are: "file", "s3",
+                               "zookeeper" or "none". Additional config
+                               will be required depending on which type
+                               you are using.
+    --configcheckms <arg>      Period (ms) to check for shared config
+                               updates. Default is: 30000
+    --headingtext <arg>        Extra text to display in UI header
+    --hostname <arg>           Hostname to use for this JVM. Default is:
+                               lgml-jzimmerman
+    --jquerystyle <arg>        Styling used for the JQuery-based UI.
+                               Currently available options: red, black,
+                               custom
+    --loglines <arg>           Max lines of logging to keep in memory for
+                               display. Default is 1000.
+    --nodemodification <arg>   If true, the Explorer UI will allow nodes
+                               to be modified (use with caution).
+    --port <arg>               Port for the HTTP Server. Default is: 8080
+    --timeout <arg>            Connection timeout (ms) for ZK connections.
+                               Default is 30000.
 
+== S3 Options ==
+    --s3credentials <arg>   Optional credentials to use for s3backup or
+                            s3config. Argument is the path to an AWS
+                            credential properties file with two
+                            properties:
+                            com.netflix.exhibitor.s3.access-key-id and
+                            com.netflix.exhibitor.s3.access-secret-key
 
-*Configuration:*
-Exhibitor relies on *shared* configuration (see the separate wiki on [[Shared Configuration]]). The standalone version supports two methods: a shared file or Amazon's S3.
+== Configuration Options for Type "s3" ==
+    --s3config <arg>         The bucket name and key to store the config
+                             (s3credentials may be provided as well).
+                             Argument is [bucket name]:[key].
+    --s3configprefix <arg>   When using AWS S3 shared config files, the
+                             prefix to use for values such as locks.
+                             Default is exhibitor-
 
-_Shared File_
+== Configuration Options for Type "zookeeper" ==
+    --zkconfigconnect <arg>   The initial connection string for ZooKeeper
+                              shared config storage. E.g:
+                              "host1:2181,host2:2181..."
+    --zkconfigpollms <arg>    The period in ms to check for changes in the
+                              config ensemble. The default is: 10000
+    --zkconfigretry <arg>     The retry values to use in the form
+                              sleep-ms:retry-qty. The default is: 1000:3
+    --zkconfigzpath <arg>     The base ZPath that Exhibitor should use.
+                              E.g: "/exhibitor/config"
 
-|_.Option|_.Description|
-|<code>--fsconfigdir</code>|Path to store shared configuration. Exhibitor uses file system locks so you should specify a file on a shared server.|
+== Configuration Options for Type "file" ==
+    --fsconfigdir <arg>          Directory to store Exhibitor properties
+                                 (cannot be used with s3config). Exhibitor
+                                 uses file system locks so you can specify
+                                 a shared location so as to enable
+                                 complete ensemble management. Default
+                                 location is
+                                 /Users/jzimmerman/exhibitor-test
+    --fsconfiglockprefix <arg>   A prefix for a locking mechanism. Used in
+                                 conjunction with fsconfigdir. Default is
+                                 exhibitor-lock-
+    --fsconfigname <arg>         The name of the file to store config in.
+                                 Used in conjunction with fsconfigdir.
+                                 Default is exhibitor.properties
 
-_Amazon S3_
+== Configuration Options for Type "none" ==
+    --noneconfigdir <arg>   Directory to store the local configuration
+                            file. Config type "none" is a special purpose
+                            type that should only be used when running a
+                            second ZooKeeper ensemble that is used for
+                            storing config. DO NOT USE THIS MODE for a
+                            normal ZooKeeper ensemble.
 
-|_.Option|_.Description|
-|<code>--s3credentials</code>|Path to a properties file containing AWS access credentials. The file must contain two properties: <code>com.netflix.exhibitor.s3.access-key-id</code> and <code>com.netflix.exhibitor.s3.access-secret-key</code>|
-|<code>--s3config</code>|S3 bucket and key in the form <code>[bucket name]:[key]</code>.|
+== Backup Options ==
+    --filesystembackup <arg>   If true, enables file system backup of
+                               ZooKeeper log files.
+    --s3backup <arg>           If true, enables AWS S3 backup of ZooKeeper
+                               log files (s3credentials may be provided as
+                               well).
 
-*Backups:*
-Exhibitor can periodically backup ZooKeeper's log files. See the separate wiki on [[Backups]] for details. The standalone version supports two types of backups: backups to a file system directory or backups to Amazon's S3.
+== Authorization Options ==
+    --basicauthrealm <arg>    Basic Auth Realm to Protect the Exhibitor UI
+    --consolepassword <arg>   Basic Auth Password to Protect the Exhibitor
+                              UI
+    --consoleuser <arg>       Basic Auth Username to Protect the Exhibitor
+                              UI
+    --curatorpassword <arg>   Basic Auth Password to Protect cluster list
+                              api
+    --curatoruser <arg>       Basic Auth Password to Protect the cluster
+                              list api
 
-_Directory_
-
-|_.Option|_.Default|_.Description|
-|<code>--filesystembackup</code>|false|If true, enables log backups to a directory (configured in the Exhibitor web app)|
-
-_Amazon S3_
-
-|_.Option|_.Default|_.Description|
-|<code>--s3credentials</code>|n/a|Path to a properties file containing AWS access credentials. The file must contain two properties: <code>com.netflix.exhibitor.s3.access-key-id</code> and <code>com.netflix.exhibitor.s3.access-secret-key</code>|
-|<code>--s3backup</code>|false|If true, enables S3 backups (bucket and key are configured in the Exhibitor web app)|
-
+== ACL Options ==
+    --aclid <arg>       Enable ACL for Exhibitor's internal ZooKeeper
+                        connection. This sets the ACL's ID.
+    --aclperms <arg>    Enable ACL for Exhibitor's internal ZooKeeper
+                        connection. This sets the ACL's Permissions - a
+                        comma list of possible permissions. If this isn't
+                        specified the permission is set to ALL. Values:
+                        read, write, create, delete, admin
+    --aclscheme <arg>   Enable ACL for Exhibitor's internal ZooKeeper
+                        connection. This sets the ACL's Scheme.
+```
