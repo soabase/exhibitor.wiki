@@ -1,0 +1,3 @@
+Exhibitor is designed so that one instance of the Exhibitor application runs on each server that runs a ZooKeeper Server instance. i.e. in a ZooKeeper ensemble of three instances you will also have three instances of Exhibitor.
+
+For the standalone version, copy exhibitor-xxx.jar to each server running ZooKeeper server. Use init.d or something similar to enable auto-run of Exhibitor.
