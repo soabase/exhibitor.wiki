@@ -4,7 +4,7 @@ The Exhibitor WAR file is built using Apache Maven (Gradle is currently missing 
 
 # Download the project from here: "WAR project":https://github.com/Netflix/exhibitor/tree/master/exhibitor-standalone/src/main/resources/buildscripts/war/maven
 # Edit the @exhibitor.properties@ file (see below for details) found at @src/main/resources/exhibitor.properties@
-# Create the WAR via this Maven command: @mvn clean compile war:war@
+# Create the WAR via this Maven command: @mvn clean compile war:war@ - the WAR file can then be found in the @target@ directory.
 
 h2. exhibitor.properties
 
