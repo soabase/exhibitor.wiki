@@ -1,5 +1,4 @@
-This wiki documents how to build the standlone version of Exhibitor. If you'd prefer to use Exhibitor as a WAR file: see this wiki: [[Building A WAR FileNew Page Edit Page Page History
-]]. If you need to integrate Exhibitor into an existing application, please see the separate wiki on [[Integrating Exhibitor]].
+This wiki documents how to build the standlone version of Exhibitor. If you'd prefer to use Exhibitor as a WAR file: see this wiki: [[Building A WAR File]]. If you need to integrate Exhibitor into an existing application, please see the separate wiki on [[Integrating Exhibitor]].
 
 The standalone version of Exhibitor does not require any additional work, but it must be assembled into an executable JAR. There are several ways to do this. The easiest is to use Maven or Gradle.
 
