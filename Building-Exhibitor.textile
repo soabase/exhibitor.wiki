@@ -6,7 +6,7 @@ h3. Maven
 
 To assemble Exhibitor with Maven:
 
-* Download "this pom file":https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/maven/pom.xml into a new directory. 
+* Download "this pom file":https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/standalone/maven/pom.xml into a new directory. 
 * cd into the new directory
 * Edit the pom file if needed
 * From a command prompt enter:
