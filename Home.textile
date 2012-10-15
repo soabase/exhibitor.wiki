@@ -27,5 +27,5 @@ h1. Maven / Artifacts
 Exhibitor binaries are published to Maven Central.
 
 |_.GroupID/Org|_.ArtifactID/Name|_.Description|
-|com.netflix.exhibitor|exhibitor-standalone|Self-containing, runnable version of Exhibitor|
+|com.netflix.exhibitor|exhibitor-standalone|Self-containing, runnable version of Exhibitor (as an application or a WAR file)|
 |com.netflix.exhibitor|exhibitor-core|Library version of Exhibitor that can be integrated into your application|
