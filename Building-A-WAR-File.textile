@@ -1,1 +1,7 @@
-TBD
+This wiki documents how to build the WAR file version of Exhibitor. If you’d prefer to use Exhibitor as a standalone application see this wiki: [[Building Exhibitor]]. If you need to integrate Exhibitor into an existing application, please see the separate wiki on [[Integrating Exhibitor]].
+
+The Exhibitor WAR file is built using Apache Maven (Gradle is currently missing needed "overlay" support). Here are the steps for creating the Exhibitor WAR file:
+
+# Download the project from here: "WAR project":https://github.com/Netflix/exhibitor/tree/master/exhibitor-standalone/src/main/resources/buildscripts/war/maven
+# Edit the @exhibitor.properties@ file (see below for details) found at @src/main/resources/exhibitor.properties@
+# Create the WAR via this Maven command: @mvn clean compile war:war@
