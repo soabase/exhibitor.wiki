@@ -5,3 +5,14 @@ The Exhibitor WAR file is built using Apache Maven (Gradle is currently missing 
 # Download the project from here: "WAR project":https://github.com/Netflix/exhibitor/tree/master/exhibitor-standalone/src/main/resources/buildscripts/war/maven
 # Edit the @exhibitor.properties@ file (see below for details) found at @src/main/resources/exhibitor.properties@
 # Create the WAR via this Maven command: @mvn clean compile war:war@
+
+h2. exhibitor.properties
+
+You must set the exhibitor properties file as needed. The properties correspond one-to-one to the command line values described in the standalone version (see [[Running Exhibitor]]). The only difference is the naming. Each property is prefixed with "exhibitor-". So, if the [[Running Exhibitor]] page says an option is "--configtype" then the exhibitor.properties name is "exibitor-configtype".
+
+Here is an example simple exhibitor.properties file:
+
+<pre>
+exhibitor-configtype=file
+exhibitor-port=8888
+</pre>
