@@ -25,7 +25,7 @@ h3. Gradle
 
 To assemble Exhibitor with Gradle:
 
-* Download "this build file":https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/gradle/build.gradle into a new directory. 
+* Download "this build file":https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/standalone/gradle/build.gradle into a new directory. 
 * cd into the new directory
 * Edit the file if needed
 * From a command prompt enter:
