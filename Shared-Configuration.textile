@@ -1,3 +1,21 @@
-Exhibitor relies on being able to share configuration with each running instance. In the standalone version this is accomplished either by using Amazon's S3 or via a shared file. If you are integrating Exhibitor into your own application you can use one of these methods or another of your choosing (e.g. a RDBMS).
+Exhibitor relies on being able to share configuration with each running instance. In the standalone version this is accomplished either by using Amazon's S3, a shared/networked file or a separate ZooKeeper cluster. If you are integrating Exhibitor into your own application you can use one of these methods or another of your choosing (e.g. a RDBMS).
 
 When changes to the configuration are made in the Exhibitor web application, the other instances will notice the change and act accordingly. If needed, each ZooKeeper instance will be stopped, the zoo.cfg rebuilt and ZooKeeper restarted. 
+
+h3. S3
+
+At Netflix we are currently using Amazon's S3 for shared configuration. This diagram shows how it works:
+
+!assets/s3-config.png!
+
+h3. File
+
+Alternatively, you can use a shared/networked file for shared configuration:
+
+!assets/file-config.png!
+
+h3. ZooKeeper
+
+Exhibitor supports using a dedicated ZooKeeper ensemble for storing shared configuration. That ZooKeeper ensemble can even run Exhibitor (in "standalone mode"):
+
+!assets/zk-config.png!
