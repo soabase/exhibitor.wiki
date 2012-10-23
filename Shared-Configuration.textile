@@ -2,20 +2,20 @@ Exhibitor relies on being able to share configuration with each running instance
 
 When changes to the configuration are made in the Exhibitor web application, the other instances will notice the change and act accordingly. If needed, each ZooKeeper instance will be stopped, the zoo.cfg rebuilt and ZooKeeper restarted. 
 
-h3. S3
+h3. S3 - configuration type "s3"
 
 At Netflix we are currently using Amazon's S3 for shared configuration. This diagram shows how it works:
 
 !assets/s3-config.png!
 
-h3. File
+h3. File - configuration type "file"
 
 Alternatively, you can use a shared/networked file for shared configuration:
 
 !assets/file-config.png!
 
-h3. ZooKeeper
+h3. ZooKeeper - configuration type "zookeeper"
 
-Exhibitor supports using a dedicated ZooKeeper ensemble for storing shared configuration. That ZooKeeper ensemble can even run Exhibitor (in "standalone mode"):
+Exhibitor supports using a dedicated ZooKeeper ensemble for storing shared configuration. That ZooKeeper ensemble can even run Exhibitor (in "standalone mode" - configuration type "none"):
 
 !assets/zk-config.png!
