@@ -17,6 +17,12 @@ Here is the current set of options:
                                you are using.
     --configcheckms <arg>      Period (ms) to check for shared config
                                updates. Default is: 30000
+    --defaultconfig <arg>      full path to a file that contains
+                               initial/default values for
+                               Exhibitor/ZooKeeper config values. The file
+                               is a standard property file. The property
+                               names are listed below. The file can
+                               specify some or all of the properties.
     --headingtext <arg>        Extra text to display in UI header
     --hostname <arg>           Hostname to use for this JVM. Default is:
                                lgml-jzimmerman
@@ -28,6 +34,11 @@ Here is the current set of options:
     --nodemodification <arg>   If true, the Explorer UI will allow nodes
                                to be modified (use with caution).
     --port <arg>               Port for the HTTP Server. Default is: 8080
+    --servo <arg>              true/false (default is false). If enabled,
+                               ZooKeeper will be queried once a minute for
+                               its state via the 'mntr' four letter word
+                               (this requires ZooKeeper 3.4.x+). Servo
+                               will be used to publish this data via JMX.
     --timeout <arg>            Connection timeout (ms) for ZK connections.
                                Default is 30000.
 
@@ -48,15 +59,27 @@ Here is the current set of options:
                              Default is exhibitor-
 
 == Configuration Options for Type "zookeeper" ==
-    --zkconfigconnect <arg>   The initial connection string for ZooKeeper
-                              shared config storage. E.g:
-                              "host1:2181,host2:2181..."
-    --zkconfigpollms <arg>    The period in ms to check for changes in the
-                              config ensemble. The default is: 10000
-    --zkconfigretry <arg>     The retry values to use in the form
-                              sleep-ms:retry-qty. The default is: 1000:3
-    --zkconfigzpath <arg>     The base ZPath that Exhibitor should use.
-                              E.g: "/exhibitor/config"
+    --zkconfigconnect <arg>         The initial connection string for
+                                    ZooKeeper shared config storage. E.g:
+                                    "host1:2181,host2:2181..."
+    --zkconfigexhibitorpath <arg>   Used if the ZooKeeper shared config is
+                                    also running Exhibitor. This is the
+                                    URI path for the REST call. The
+                                    default is: /
+    --zkconfigexhibitorport <arg>   Used if the ZooKeeper shared config is
+                                    also running Exhibitor. This is the
+                                    port that Exhibitor is listening on.
+                                    IMPORTANT: if this value is not set it
+                                    implies that Exhibitor is not being
+                                    used on the ZooKeeper shared config.
+    --zkconfigpollms <arg>          The period in ms to check for changes
+                                    in the config ensemble. The default
+                                    is: 10000
+    --zkconfigretry <arg>           The retry values to use in the form
+                                    sleep-ms:retry-qty. The default is:
+                                    1000:3
+    --zkconfigzpath <arg>           The base ZPath that Exhibitor should
+                                    use. E.g: "/exhibitor/config"
 
 == Configuration Options for Type "file" ==
     --fsconfigdir <arg>          Directory to store Exhibitor properties
@@ -109,4 +132,26 @@ Here is the current set of options:
                         read, write, create, delete, admin
     --aclscheme <arg>   Enable ACL for Exhibitor's internal ZooKeeper
                         connection. This sets the ACL's Scheme.
+
+== Default Property Names ==
+	log-index-directory
+	zookeeper-install-directory
+	zookeeper-data-directory
+	zookeeper-log-directory
+	servers-spec
+	backup-extra
+	zoo-cfg-extra
+	java-environment
+	log4j-properties
+	client-port
+	connect-port
+	election-port
+	check-ms
+	cleanup-period-ms
+	cleanup-max-files
+	backup-max-store-ms
+	backup-period-ms
+	auto-manage-instances
+	auto-manage-instances-settling-period-ms
+	observer-threshold
 </pre>
