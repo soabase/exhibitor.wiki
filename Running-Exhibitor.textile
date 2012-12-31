@@ -9,6 +9,7 @@ The above describes running with the default configuration, however you'll likel
 Here is the current set of options:
 
 <pre>
+Exhibitor dev
  -?,--help                     Print this help
  -c,--configtype <arg>         Defines which configuration type you want
                                to use. Choices are: "file", "s3",
@@ -17,7 +18,7 @@ Here is the current set of options:
                                you are using.
     --configcheckms <arg>      Period (ms) to check for shared config
                                updates. Default is: 30000
-    --defaultconfig <arg>      full path to a file that contains
+    --defaultconfig <arg>      Full path to a file that contains
                                initial/default values for
                                Exhibitor/ZooKeeper config values. The file
                                is a standard property file. The property
@@ -34,6 +35,11 @@ Here is the current set of options:
     --nodemodification <arg>   If true, the Explorer UI will allow nodes
                                to be modified (use with caution).
     --port <arg>               Port for the HTTP Server. Default is: 8080
+    --prefspath <arg>          Certain values (such as Control Panel
+                               values) are stored in a preferences file.
+                               By default, Preferences.userRoot() is used.
+                               Use this option to specify a different file
+                               path.
     --servo <arg>              true/false (default is false). If enabled,
                                ZooKeeper will be queried once a minute for
                                its state via the 'mntr' four letter word
