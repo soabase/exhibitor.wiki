@@ -9,7 +9,6 @@ The above describes running with the default configuration, however you'll likel
 Here is the current set of options:
 
 <pre>
-Exhibitor dev
  -?,--help                     Print this help
  -c,--configtype <arg>         Defines which configuration type you want
                                to use. Choices are: "file", "s3",
@@ -55,6 +54,9 @@ Exhibitor dev
                             properties:
                             com.netflix.exhibitor.s3.access-key-id and
                             com.netflix.exhibitor.s3.access-secret-key
+    --s3region <arg>        Optional region for S3 calls (e.g.
+                            "eu-west-1"). Will be used to set the S3
+                            client's endpoint.
 
 == Configuration Options for Type "s3" ==
     --s3config <arg>         The bucket name and key to store the config
