@@ -1,0 +1,3 @@
+h3. SimpleFinance
+
+SimpleFinance have a Chef recipe for installing ZooKeeper and Exhibitor: [[https://github.com/SimpleFinance/chef-zookeeper]]
