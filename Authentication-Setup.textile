@@ -43,3 +43,8 @@ admin: admin-password,role
 user: user-password,role
 moderator: manager-password,role
 ```
+
+h3. Client Setup
+
+IMPORTANT: When authentication/security is enabled in Exhibitor (any of its versions) you must configure remote client authentication as well. See the related wiki: [[Remote Client Authorization]].
+
