@@ -36,7 +36,7 @@ The argument is a path to a web.xml file with security information (all other ta
 
 h3. @--realm@
 
-The argument specifies the realm as [realm name]:[path/url]. The path/url must point to a realm properties file as described here (see HashUserRealm): [[http://docs.codehaus.org/display/JETTY/Realms]]. Here's an example file:
+The argument specifies the realm as [realm name]:[path/url]. The realm name denotes which realm to use from the file. The path/url must point to a realm properties file as described here (see HashUserRealm): [[http://docs.codehaus.org/display/JETTY/Realms]]. Here's an example file:
 
 ```
 admin: admin-password,role
