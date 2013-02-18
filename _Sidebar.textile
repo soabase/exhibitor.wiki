@@ -5,6 +5,7 @@
 ** "Buidling/Assembling":https://github.com/Netflix/exhibitor/wiki/Building-Exhibitor
 ** "Installing":https://github.com/Netflix/exhibitor/wiki/Installing
 ** "Running":https://github.com/Netflix/exhibitor/wiki/Running-Exhibitor
+** [[Authentication Setup]]
 * WAR File
 ** [[Buidling/Assembling|Building a WAR File]]
 ** [[Installing the WAR File]]
@@ -25,6 +26,7 @@
 ** [[Lock Analyzer]]
 ** [[Workflows]]
 ** [[Curator Integration]]
+** [[Remote Authorization]]
 * REST API
 ** "Introduction":https://github.com/Netflix/exhibitor/wiki/REST-Introduction
 ** "Entities":https://github.com/Netflix/exhibitor/wiki/REST-Entities
