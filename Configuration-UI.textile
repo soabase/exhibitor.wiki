@@ -8,6 +8,8 @@ Exhibitor relies on shared configuration. Please see the separate wiki on [[Shar
 |ZooKeeper Install Dir|The local path to the ZooKeeper installation|
 |ZooKeeper Data Dir|The local path to store ZooKeeper data|
 
+*IMPORTANT:* Exhibitor will stay in the "latent" state until the Path Configuration values have been set.
+
 *Ensemble Configuration*
 
 |_.Configuration|_.Description|
