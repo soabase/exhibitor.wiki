@@ -4,7 +4,7 @@ An important thing to note is that Exhibitor will make remote connections to the
 
 h3. Command Line
 
-The @realm@ argument specifies a realm file containing authentication details. See [[Authentication Setup]] for details on this file. The @remoteauth@ argument is: <type>:<realm-user>. "type" must be either "basic" or "digest". "realm-user" is the user to use from the realm file. Remote connections to other Exhibitor instances will use the user/password from the real file entry that matches the realm user.
+The @realm@ argument specifies a realm file containing authentication details. See [[Authentication Setup]] for details on this file. The @remoteauth@ argument is: [type]:[realm-user]. "type" must be either "basic" or "digest". "realm-user" is the user to use from the realm file. Remote connections to other Exhibitor instances will use the user/password from the real file entry that matches the realm user.
 
 h3. RemoteConnectionConfiguration
 
