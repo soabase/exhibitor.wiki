@@ -26,7 +26,7 @@
 ** [[Lock Analyzer]]
 ** [[Workflows]]
 ** [[Curator Integration]]
-** [[Remote Authorization]]
+** [[Remote Client Authorization]]
 * REST API
 ** "Introduction":https://github.com/Netflix/exhibitor/wiki/REST-Introduction
 ** "Entities":https://github.com/Netflix/exhibitor/wiki/REST-Entities
