@@ -18,6 +18,7 @@ Maven should create a directory named "target" and a file named "exhibitor-1.0-j
 ```
 > java -jar target/exhibitor-1.0-jar-with-dependencies.jar --help
 ```
+_NOTE: the jar name may be different._
 
 You should see help for the Exhibitor command line options.
 
@@ -37,4 +38,6 @@ Gradle should create a directory named "build/libs" and a file named "exhibitor-
 ```
 > java -jar build/libs/exhibitor-1.0.jar --help
 ```
+_NOTE: the jar name may be different._
+
 You should see help for the Exhibitor command line options.
