@@ -2,7 +2,7 @@ Exhibitor will periodically backup ZooKeeper transaction log files. Given the na
 
 To create a new index, click the New Index button.
 
-!https://github.com/Netflix/exhibitor/wiki/assets/new-index.png(Restore)!
+!https://github.com/Netflix/exhibitor/wiki/assets/new-index2.png(Restore)!
 
 From this dialog, you can choose to index the current ZooKeeper transaction logs, a specific transaction log somewhere on disk, or a backed-up transaction log.
 
