@@ -27,7 +27,7 @@ Exhibitor relies on shared configuration. Please see the separate wiki on [[Shar
 
 *Automatic Instance Management Configuration*
 
-|Dead Instance Threshold|The number of milliseconds to consider an instance dead and, thus, a candidate for automatic instance cleanup.|
+|Settling Period|Automatic Server List management will wait this long until the ZooKeeper ensemble has settled - i.e. no changes in quorum, etc. - before adding/removing instances.|
 |Observer Threshold|Marks which instances are made Observers by automatic instance management. Instances below this number are normal instances. Instances from this number and up are Observers.|
 
 *Miscellaneous Configuration*
