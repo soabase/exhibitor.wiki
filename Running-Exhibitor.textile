@@ -25,7 +25,7 @@ Here is the current set of options:
                                specify some or all of the properties.
     --headingtext <arg>        Extra text to display in UI header
     --hostname <arg>           Hostname to use for this JVM. Default is:
-                               lgml-jzimmerman
+                               reverse-dns lookup
     --jquerystyle <arg>        Styling used for the JQuery-based UI.
                                Currently available options: red, black,
                                custom
