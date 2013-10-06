@@ -27,8 +27,10 @@ Exhibitor relies on shared configuration. Please see the separate wiki on [[Shar
 
 *Automatic Instance Management Configuration*
 
+|Fixed Ensemble Size|If non-zero, automatic instance management will attempt to keep the ensemble at this fixed size.|
 |Settling Period|Automatic Server List management will wait this long until the ZooKeeper ensemble has settled - i.e. no changes in quorum, etc. - before adding/removing instances.|
 |Observer Threshold|Marks which instances are made Observers by automatic instance management. Instances below this number are normal instances. Instances from this number and up are Observers.|
+|All At Once|If set to 'yes', automatic instance management will apply changes all at once instead of via rolling config change. Experience has shown that rolling config changes can lead to runtime problems with the ZooKeeper ensemble.|
 
 *Miscellaneous Configuration*
 
