@@ -1,4 +1,4 @@
-Exhibitor relies on [Shared Configuration] and comes bundled with two potential implementations: Filesystem-based and S3-based. You should choose one of these or write your own.
+Exhibitor relies on [[Shared Configuration]] and comes bundled with two potential implementations: Filesystem-based and S3-based. You should choose one of these or write your own.
 
 h3. S3
 
