@@ -4,7 +4,39 @@ When changes to the configuration are made in the Exhibitor web application, the
 
 h3. S3 - configuration type "s3"
 
-At Netflix we are currently using Amazon's S3 for shared configuration. This diagram shows how it works:
+At Netflix we are currently using Amazon's S3 for shared configuration.
+
+Here is an example IAM policy to allow Exhibitor to communicate with an S3 bucket:
+
+```json
+{
+  "Statement": [
+    {
+      "Sid": "Stmt1386687089728",
+      "Action": [
+        "s3:AbortMultipartUpload",
+        "s3:DeleteObject",
+        "s3:GetBucketAcl",
+        "s3:GetBucketPolicy",
+        "s3:GetObject",
+        "s3:GetObjectAcl",
+        "s3:ListBucket",
+        "s3:ListBucketMultipartUploads",
+        "s3:ListMultipartUploadParts",
+        "s3:PutObject",
+        "s3:PutObjectAcl"
+      ],
+      "Effect": "Allow",
+      "Resource": [
+        "arn:aws:s3:::bucket-name/*",
+        "arn:aws:s3:::bucket-name"
+      ]
+    }
+  ]
+}
+```
+
+This diagram shows how it works:
 
 !assets/s3-config.png!
 
