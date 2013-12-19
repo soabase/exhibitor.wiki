@@ -127,7 +127,7 @@ Here is the current set of options:
                               UI
     --curatorpassword <arg>   Basic Auth Password to Protect cluster list
                               api
-    --curatoruser <arg>       Basic Auth Password to Protect the cluster
+    --curatoruser <arg>       Basic Auth Username to Protect the cluster
                               list api
 
 == ACL Options ==
