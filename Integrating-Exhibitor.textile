@@ -13,4 +13,4 @@ Exhibitor must be part of a Java Web Application Container. Some common containe
 
 h3. Custom Styling
 
-Alternate colors are supported for the UI. The builtin choices are red and black. You can also provide your own version. Go to [[http://jqueryui.com/download]] and build a (legacy) custom style and download it. Put it in in the classpath as "com/netflix/exhibitor/core/ui/css/jquery/custom/..." where "..." is the contents of the built JQueryUI files. Rename the css file to "jquery-ui.custom.css". Then, pass "custom" as the JQueryStyle value.
+Alternate colors are supported for the UI. The builtin choices are red and black. You can also provide your own version. Go to [[http://jqueryui.com/download]] and build a (legacy) custom style and download it. Put it in in the classpath as "com/netflix/exhibitor/core/ui/css/jquery/custom/..." where "..." is the js and css directories of the built JQueryUI files. Rename the css file to "jquery-ui.custom.css". Then, pass "custom" as the JQueryStyle value.
