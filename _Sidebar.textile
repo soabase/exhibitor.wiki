@@ -7,7 +7,7 @@
 ** "Running":https://github.com/Netflix/exhibitor/wiki/Running-Exhibitor
 ** [[Authentication Setup]]
 * WAR File
-** [[Buidling/Assembling|Building a WAR File]]
+** [[Building/Assembling|Building a WAR File]]
 ** [[Installing the WAR File]]
 * Core/Library
 ** "Integrating Exhibitor":https://github.com/Netflix/exhibitor/wiki/Integrating-Exhibitor
