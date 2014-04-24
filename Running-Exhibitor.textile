@@ -25,14 +25,15 @@ Here is the current set of options:
                                specify some or all of the properties.
     --headingtext <arg>        Extra text to display in UI header
     --hostname <arg>           Hostname to use for this JVM. Default is:
-                               reverse-dns lookup
+                               aldh009.aldc.att.com
     --jquerystyle <arg>        Styling used for the JQuery-based UI.
                                Currently available options: red, black,
                                custom
     --loglines <arg>           Max lines of logging to keep in memory for
                                display. Default is 1000.
     --nodemodification <arg>   If true, the Explorer UI will allow nodes
-                               to be modified (use with caution).
+                               to be modified (use with caution). Default
+                               is true.
     --port <arg>               Port for the HTTP Server. Default is: 8080
     --prefspath <arg>          Certain values (such as Control Panel
                                values) are stored in a preferences file.
@@ -96,7 +97,7 @@ Here is the current set of options:
                                  a shared location so as to enable
                                  complete ensemble management. Default
                                  location is
-                                 /Users/jzimmerman/exhibitor-test
+                                 /opt/app/grid/products/exhibitor2/bin
     --fsconfiglockprefix <arg>   A prefix for a locking mechanism. Used in
                                  conjunction with fsconfigdir. Default is
                                  exhibitor-lock-
@@ -120,15 +121,39 @@ Here is the current set of options:
                                well).
 
 == Authorization Options ==
+    --realm <arg>        Specifies the realm as [realm name]:[path/url].
+                         The path/url must point to a realm properties
+                         file as described here (see HashUserRealm):
+                         http://docs.codehaus.org/display/JETTY/Realms
+    --remoteauth <arg>   Exhibitor uses the Jersey Client to remotely
+                         connect to each Exhibitor instance in the
+                         ensemble. If you have security enabled for
+                         Exhibitor you also need to specify authorization
+                         for the remote client. The argument for
+                         remoteauth is: <type>:<realm-user>. "type" must
+                         be either "basic" or "digest". "realm-user" is
+                         the user to use from the realm file.
+    --security <arg>     Path to a web.xml file with security information
+                         (all other tags are ignored). See
+                         http://docs.oracle.com/javaee/6/tutorial/doc/gkba
+                         a.html.
+
+== Deprecated Authorization Options ==
     --basicauthrealm <arg>    Basic Auth Realm to Protect the Exhibitor UI
+                              (DEPRECATED - use --security/--realm
+                              instead)
     --consolepassword <arg>   Basic Auth Password to Protect the Exhibitor
-                              UI
+                              UI (DEPRECATED - use --security/--realm
+                              instead)
     --consoleuser <arg>       Basic Auth Username to Protect the Exhibitor
-                              UI
+                              UI (DEPRECATED - use --security/--realm
+                              instead)
     --curatorpassword <arg>   Basic Auth Password to Protect cluster list
-                              api
-    --curatoruser <arg>       Basic Auth Username to Protect the cluster
-                              list api
+                              api (DEPRECATED - use --security/--realm
+                              instead)
+    --curatoruser <arg>       Basic Auth Password to Protect the cluster
+                              list api (DEPRECATED - use
+                              --security/--realm instead)
 
 == ACL Options ==
     --aclid <arg>       Enable ACL for Exhibitor's internal ZooKeeper
@@ -142,24 +167,26 @@ Here is the current set of options:
                         connection. This sets the ACL's Scheme.
 
 == Default Property Names ==
-	log-index-directory
-	zookeeper-install-directory
-	zookeeper-data-directory
-	zookeeper-log-directory
-	servers-spec
-	backup-extra
-	zoo-cfg-extra
-	java-environment
-	log4j-properties
-	client-port
-	connect-port
-	election-port
-	check-ms
-	cleanup-period-ms
-	cleanup-max-files
-	backup-max-store-ms
-	backup-period-ms
-	auto-manage-instances
-	auto-manage-instances-settling-period-ms
-	observer-threshold
+        log-index-directory
+        zookeeper-install-directory
+        zookeeper-data-directory
+        zookeeper-log-directory
+        servers-spec
+        backup-extra
+        zoo-cfg-extra
+        java-environment
+        log4j-properties
+        client-port
+        connect-port
+        election-port
+        check-ms
+        cleanup-period-ms
+        cleanup-max-files
+        backup-max-store-ms
+        backup-period-ms
+        auto-manage-instances
+        auto-manage-instances-settling-period-ms
+        observer-threshold
+        auto-manage-instances-fixed-ensemble-size
+        auto-manage-instances-apply-all-at-once
 </pre>
