@@ -1,3 +1,11 @@
 h3. SimpleFinance
 
 SimpleFinance have a Chef recipe for installing ZooKeeper and Exhibitor: [[https://github.com/SimpleFinance/chef-zookeeper]]
+
+h3. The Factory
+
+* cloudformation-zookeeper [[https://github.com/thefactory/cloudformation-zookeeper]]
+Full deployment of an Exhibitor-managed ZK cluster on AWS via CloudFormation.
+
+* docker-zk-exhibitor [[https://github.com/thefactory/docker-zk-exhibitor]]
+Run an Exhibitor-managed ZK instance inside a Docker container. Trusted build available on Docker's Central Index as thefactory/zookeeper-exhibitor.
