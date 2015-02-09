@@ -11,12 +11,12 @@ To assemble Exhibitor with Maven:
 * Edit the pom file if needed
 * From a command prompt enter:
 ```
-> mvn assembly:single
+> mvn clean package
 ```
 
 Maven should create a directory named "target" and a file named "exhibitor-1.0-jar-with-dependencies.jar". To test the JAR, enter:
 ```
-> java -jar target/exhibitor-1.0-jar-with-dependencies.jar --help
+> java -jar target/exhibitor-1.0.jar --help
 ```
 _NOTE: the jar name may be different._
 
