@@ -14,7 +14,7 @@ To assemble Exhibitor with Maven:
 > mvn clean package
 ```
 
-Maven should create a directory named "target" and a file named "exhibitor-1.0-jar-with-dependencies.jar". To test the JAR, enter:
+Maven should create a directory named "target" and a file named "exhibitor-1.0.jar". To test the JAR, enter:
 ```
 > java -jar target/exhibitor-1.0.jar --help
 ```
