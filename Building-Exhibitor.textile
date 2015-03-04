@@ -6,7 +6,7 @@ h3. Maven
 
 To assemble Exhibitor with Maven:
 
-* Download "this pom file":https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/standalone/maven/pom.xml into a new directory. 
+* Download "this pom file": https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/standalone/maven/pom.xml into a new directory. 
 * cd into the new directory
 * Edit the pom file if needed
 * From a command prompt enter:
@@ -28,17 +28,17 @@ To assemble Exhibitor with Gradle:
 
 *NOTE: THE GRADLE BUILD IS NOT CURRENTLY WORKING. WE'D APPRECIATE HELP IN BUILDING A FAT/UBER JAR IN GRADLE.*
 
-* Download "this build file":https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/standalone/gradle/build.gradle into a new directory. 
+* Download "this build file": https://raw.github.com/Netflix/exhibitor/master/exhibitor-standalone/src/main/resources/buildscripts/standalone/gradle/build.gradle into a new directory. 
 * cd into the new directory
 * Edit the file if needed
 * From a command prompt enter:
 ```
-> gradle jar
+> gradle shadowJar
 ```
 
-Gradle should create a directory named "build/libs" and a file named "exhibitor-1.0.jar". To test the JAR, enter:
+Gradle should create a directory named "build/libs" and a file named "exhibitor-XXXXX-all.jar". To test the JAR, enter:
 ```
-> java -jar build/libs/exhibitor-1.0.jar --help
+> java -jar build/libs/exhibitor-XXXX-all.jar --help
 ```
 _NOTE: the jar name may be different._
 
