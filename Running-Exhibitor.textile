@@ -190,3 +190,5 @@ Here is the current set of options:
         auto-manage-instances-fixed-ensemble-size
         auto-manage-instances-apply-all-at-once
 </pre>
+
+Note that exhibitors in an ensemble communicate with each other on the port specified by --port (default to 8080), so make sure this port is open between exhibitor processes in an ensemble.
