@@ -9,3 +9,7 @@ Full deployment of an Exhibitor-managed ZK cluster on AWS via CloudFormation.
 
 * docker-zk-exhibitor [[https://github.com/thefactory/docker-zk-exhibitor]]
 Run an Exhibitor-managed ZK instance inside a Docker container. Trusted build available on Docker's Central Index as thefactory/zookeeper-exhibitor.
+
+h3. Puppet Contribution
+
+Puppet module for managing/installing exhibitor for Apache zookeeper: https://forge.puppetlabs.com/slackey/exhibitor
