@@ -20,6 +20,11 @@ h1. Requirements/Prerequisites
 * Exhibitor is designed to be run on Unix/Linux based systems (as is Apache ZooKeeper).
 * The java CLI tool <code>jps</code> must be in the command line PATH.
 
+h1. Important Facts About Exhibitor
+
+* Exhibitor manages your zoo.cfg and myid files. Do not edit these manually as Exhibitor will overwrite them.
+* In addition to the standard ZooKeeper ports, your firewall must have Exhibitor's HTTP port open as each Exhibitor instance communicates with the others for status.
+
 h1. Maven / Artifacts
 
 Exhibitor binaries are published to Maven Central.
