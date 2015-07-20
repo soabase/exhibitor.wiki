@@ -12,4 +12,4 @@ Run an Exhibitor-managed ZK instance inside a Docker container. Trusted build av
 
 h3. Puppet Contribution
 
-Puppet module for managing/installing exhibitor for Apache zookeeper: https://forge.puppetlabs.com/slackey/exhibitor
+Puppet module for managing/installing exhibitor for Apache zookeeper: [[https://forge.puppetlabs.com/slackey/exhibitor]]
