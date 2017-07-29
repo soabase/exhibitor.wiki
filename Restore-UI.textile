@@ -1,5 +1,7 @@
 Exhibitor will periodically backup ZooKeeper transaction log files. Given the nature of data stored in ZooKeeper, however, it wouldn't make sense to restore an entire transaction log. Most of the data stored in ZooKeeper is ephemeral. Exhibitor resolves this issue by allowing you to index ZooKeeper transaction logs. You can then selectively restore individual transactions.
 
+*Note that the UI is not visible unless you enabled backup either through command line or properties file.*
+
 To create a new index, click the New Index button.
 
 !https://github.com/Netflix/exhibitor/wiki/assets/new-index2.png(Restore)!
