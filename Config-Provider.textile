@@ -7,6 +7,15 @@ The S3 Config provider is implemented by <code>S3ConfigProvider</code>. You pass
 * S3Credential - the AWS access key and id
 * S3ConfigArguments - the S3 bucket name and key to store the config
 
+
+h3. S3
+
+The Consul Config provider is implemented by <code>ConsulConfigProvider</code>. You pass an instance of this to the Exhibitor constructor. It takes arguments:
+* Consul - Consul client instance for connecting to consul cluster
+* prefix - a string indicating consul key-value path under which configs are stored
+* properties - default exhibitor properties as a Java Properties object
+* lockTimeoutMs (optional) - timeout, in milliseconds, for lock acquisition
+
 h3. Filesystem
 
 If you use <code>FileSystemConfigProvider</code> you should have a shared directory in your system. <code>FileSystemConfigProvider</code> uses I/O locks to manage the shared file.
