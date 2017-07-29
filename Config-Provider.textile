@@ -1,6 +1,6 @@
 Exhibitor relies on [[Shared Configuration]] and comes bundled with two potential implementations: Filesystem-based and S3-based. You should choose one of these or write your own.
 
-h3. Consul
+h3. S3
 
 The S3 Config provider is implemented by <code>S3ConfigProvider</code>. You pass an instance of this to the Exhibitor constructor. It takes three arguments:
 * S3ClientFactory - you should use <code>S3ClientFactoryImpl</code> unless you have special needs
@@ -8,7 +8,7 @@ The S3 Config provider is implemented by <code>S3ConfigProvider</code>. You pass
 * S3ConfigArguments - the S3 bucket name and key to store the config
 
 
-h3. S3
+h3. Consul
 
 The Consul Config provider is implemented by <code>ConsulConfigProvider</code>. You pass an instance of this to the Exhibitor constructor. It takes arguments:
 * Consul - Consul client instance for connecting to consul cluster
