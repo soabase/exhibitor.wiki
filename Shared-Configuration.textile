@@ -10,6 +10,7 @@ Here is an example IAM policy to allow Exhibitor to communicate with an S3 bucke
 
 ```json
 {
+  "Version": "2012-10-17",
   "Statement": [
     {
       "Sid": "Stmt1386687089728",
